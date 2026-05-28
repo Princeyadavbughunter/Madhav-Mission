@@ -12,11 +12,11 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2.5 mb-4">
               <Image
-                src="/images/logo.avif"
+                src="/images/logoom.jpeg"
                 alt="Om Sai Dental and Implant Center"
                 width={44}
                 height={44}
-                className="h-11 w-11 object-contain rounded-md bg-white/95 p-1"
+                className="h-11 w-11 object-cover rounded-lg"
               />
               <span className="text-lg font-semibold leading-tight">
                 Om Sai Dental
