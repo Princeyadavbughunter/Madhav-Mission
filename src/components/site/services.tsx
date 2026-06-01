@@ -7,125 +7,165 @@ import {
   Stethoscope,
   Bone,
   Baby,
-  ScanLine,
   ShieldPlus,
   Crown,
+  ArrowUpRight,
 } from "lucide-react";
-import { Card, CardContent } from "@/components/ui/card";
+
+const FEATURED = {
+  icon: Bone,
+  title: "Dental Implants",
+  desc: "Permanent, natural-looking tooth replacement using world-class implant systems. Single-tooth to full-mouth reconstruction.",
+  price: "From ₹30,000",
+  note: "No-cost EMI",
+};
 
 const SPECIALIZATIONS = [
   {
     icon: Crown,
     title: "Prosthodontics",
-    desc: "Crowns, bridges, veneers and full-mouth rehab by a qualified Prosthodontist.",
-    badge: "Specialist",
-  },
-  {
-    icon: Bone,
-    title: "Dental Implants",
-    desc: "Permanent tooth replacement with world-class implant systems.",
-    badge: "From ₹30,000",
+    desc: "Crowns, bridges, veneers and full-mouth rehab — by a qualified specialist.",
+    tone: "ink",
   },
   {
     icon: Stethoscope,
-    title: "Endodontics (RCT)",
-    desc: "Painless, single-sitting root canal treatment with advanced rotary endodontics.",
-    badge: "Specialist",
+    title: "Endodontics",
+    desc: "Painless, single-sitting root canals with advanced rotary endodontics.",
+    tone: "cream",
   },
   {
     icon: Smile,
-    title: "Orthodontics & Aligners",
+    title: "Orthodontics",
     desc: "Traditional braces and clear aligners for perfectly straight teeth.",
-    badge: "Specialist",
+    tone: "mint",
   },
 ];
 
-const SERVICES = [
-  {
-    icon: Sparkles,
-    title: "Smile Makeover",
-    desc: "Veneers, whitening and cosmetic dentistry for a confident new you.",
-  },
-  {
-    icon: ShieldPlus,
-    title: "Cleaning & Polishing",
-    desc: "Scaling, polishing and preventive care for healthy teeth and gums.",
-  },
-  {
-    icon: Baby,
-    title: "Kids Dentistry",
-    desc: "Gentle, friendly dental care designed especially for children.",
-  },
-  {
-    icon: ScanLine,
-    title: "Digital X-Ray & Scans",
-    desc: "Low-radiation digital imaging for accurate, instant diagnosis.",
-  },
+const EXTRAS = [
+  { icon: Sparkles, title: "Smile Makeover" },
+  { icon: ShieldPlus, title: "Cleaning & Polishing" },
+  { icon: Baby, title: "Kids Dentistry" },
 ];
+
+const toneStyles: Record<string, string> = {
+  ink: "bg-ink text-background border-ink",
+  cream: "bg-cream text-foreground border-border",
+  mint: "bg-mint/15 text-foreground border-mint/30",
+};
 
 export function Services() {
   return (
-    <section id="services" className="py-20 lg:py-28 bg-background">
+    <section id="services" className="py-16 sm:py-20 lg:py-32 bg-background">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl mx-auto text-center mb-14">
-          <div className="text-sm font-semibold text-primary uppercase tracking-wider mb-3">
-            Our Specializations
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 sm:gap-6 mb-10 sm:mb-12">
+          <div className="max-w-2xl">
+            <div className="text-xs font-semibold text-primary uppercase tracking-[0.2em] mb-3">
+              ● Services
+            </div>
+            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight leading-[0.95] text-balance">
+              Everything your <em className="italic text-primary">smile</em> needs,{" "}
+              under one roof.
+            </h2>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-            Specialist-driven dental care
-          </h2>
-          <p className="mt-4 text-muted-foreground text-lg">
-            Four core specializations and a full range of general dental
-            services — all delivered with quality-focused, painless treatment.
+          <p className="text-muted-foreground text-sm sm:text-base lg:text-lg max-w-md lg:text-right">
+            Four core specializations and a full range of general services —
+            quality-focused, painless, and built around you.
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
-          {SPECIALIZATIONS.map((s, i) => (
-            <motion.div
-              key={s.title}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.4, delay: i * 0.05 }}
-            >
-              <Card className="h-full hover:border-primary/50 hover:shadow-xl transition-all group relative overflow-hidden">
-                <div className="absolute top-0 right-0 bg-primary text-primary-foreground text-[10px] font-semibold px-2.5 py-1 rounded-bl-lg uppercase tracking-wider">
-                  {s.badge}
-                </div>
-                <CardContent className="p-6 flex flex-col gap-3 pt-8">
-                  <div className="grid place-items-center h-12 w-12 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                    <s.icon className="h-6 w-6" />
+        <div className="grid lg:grid-cols-12 gap-4 sm:gap-5">
+          <motion.article
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="lg:col-span-6 lg:row-span-2 relative rounded-3xl bg-primary text-primary-foreground p-6 sm:p-8 lg:p-9 overflow-hidden min-h-[320px] sm:min-h-[380px] lg:min-h-[440px] group"
+          >
+            <div
+              aria-hidden
+              className="absolute -right-10 -top-10 h-56 w-56 rounded-full bg-primary-foreground/10 group-hover:scale-110 transition-transform duration-700"
+            />
+            <div
+              aria-hidden
+              className="absolute -left-6 -bottom-6 h-32 w-32 rounded-full bg-primary-foreground/5"
+            />
+            <div className="relative flex flex-col h-full">
+              <div className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] opacity-80">
+                <span className="h-1 w-1 rounded-full bg-primary-foreground" />
+                Featured
+              </div>
+              <div className="mt-auto pt-10 sm:pt-12">
+                <FEATURED.icon className="h-9 w-9 sm:h-10 sm:w-10 mb-4 sm:mb-5 opacity-90" />
+                <h3 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[0.95] tracking-tight">
+                  {FEATURED.title}
+                </h3>
+                <p className="mt-3 sm:mt-4 text-primary-foreground/85 max-w-md leading-relaxed text-sm sm:text-base">
+                  {FEATURED.desc}
+                </p>
+                <div className="mt-6 flex flex-wrap items-end justify-between gap-3">
+                  <div>
+                    <div className="text-[10px] font-semibold uppercase tracking-[0.2em] opacity-80">
+                      Starting
+                    </div>
+                    <div className="font-display text-3xl">{FEATURED.price}</div>
+                    <div className="text-[11px] opacity-80 mt-0.5">
+                      {FEATURED.note}
+                    </div>
                   </div>
-                  <h3 className="text-lg font-semibold">{s.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
-                    {s.desc}
-                  </p>
-                </CardContent>
-              </Card>
-            </motion.div>
-          ))}
-        </div>
-
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {SERVICES.map((s, i) => (
-            <motion.div
-              key={s.title}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.4, delay: i * 0.05 }}
-            >
-              <div className="h-full rounded-xl border border-border bg-card p-5 hover:border-primary/40 hover:shadow-md transition-all group">
-                <div className="grid place-items-center h-10 w-10 rounded-lg bg-primary/10 text-primary mb-3 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                  <s.icon className="h-5 w-5" />
+                  <a
+                    href="#contact"
+                    className="group/btn inline-flex items-center gap-2 rounded-full bg-primary-foreground text-primary pl-4 pr-1.5 py-1.5 text-sm font-semibold"
+                  >
+                    Enquire
+                    <span className="grid place-items-center h-7 w-7 rounded-full bg-primary text-primary-foreground">
+                      <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover/btn:rotate-45" />
+                    </span>
+                  </a>
                 </div>
-                <h3 className="font-semibold mb-1">{s.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">
+              </div>
+            </div>
+          </motion.article>
+
+          {SPECIALIZATIONS.map((s, i) => (
+            <motion.article
+              key={s.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: 0.05 + i * 0.05 }}
+              className={`lg:col-span-2 rounded-3xl border p-6 min-h-[200px] flex flex-col justify-between hover:scale-[1.02] transition-transform ${toneStyles[s.tone]}`}
+            >
+              <div className="flex items-start justify-between">
+                <s.icon className="h-7 w-7" />
+                <span className="text-[10px] font-semibold uppercase tracking-[0.18em] opacity-70">
+                  Specialty
+                </span>
+              </div>
+              <div>
+                <h3 className="font-display text-2xl leading-tight">
+                  {s.title}
+                </h3>
+                <p className="text-[13px] mt-2 opacity-80 leading-relaxed">
                   {s.desc}
                 </p>
               </div>
-            </motion.div>
+            </motion.article>
+          ))}
+
+          {EXTRAS.map((e, i) => (
+            <motion.article
+              key={e.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: 0.15 + i * 0.04 }}
+              className="lg:col-span-2 rounded-2xl border border-border bg-card p-5 flex items-center gap-4 hover:border-primary/40 hover:shadow-sm transition-all"
+            >
+              <div className="grid place-items-center h-11 w-11 rounded-xl bg-secondary text-primary shrink-0">
+                <e.icon className="h-5 w-5" />
+              </div>
+              <h3 className="font-semibold text-sm leading-tight">{e.title}</h3>
+            </motion.article>
           ))}
         </div>
       </div>

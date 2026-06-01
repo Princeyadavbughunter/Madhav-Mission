@@ -2,40 +2,40 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Plus, Minus, HelpCircle } from "lucide-react";
+import { Plus, Minus } from "lucide-react";
 
 const FAQS = [
   {
-    q: "How much does a dental implant cost at Om Sai Dental?",
-    a: "Our dental implants start at ₹30,000 per tooth, which includes the implant fixture, abutment and crown. The final cost depends on the implant brand, bone condition and complexity of the case. We offer free consultation to give you an exact, transparent quote.",
+    q: "How much does a dental implant cost?",
+    a: "Implants start at ₹30,000 per tooth — including the fixture, abutment and crown. Final cost depends on brand, bone condition and case complexity. Free consultation gives you an exact, transparent quote.",
   },
   {
-    q: "Do you offer no-cost EMI options?",
-    a: "Yes — we offer no-cost EMI plans so you can split the treatment cost into easy monthly instalments without paying any interest. This makes quality dental care accessible to everyone.",
+    q: "Do you offer no-cost EMI?",
+    a: "Yes — split treatment cost into easy monthly instalments with zero interest. Quality care, made accessible.",
   },
   {
-    q: "Is dental implant surgery painful?",
-    a: "Not at all. Dental implants are placed under local anaesthesia, so you won't feel any pain during the procedure. Most patients report it's far more comfortable than they expected, with minimal discomfort after the procedure.",
+    q: "Is implant surgery painful?",
+    a: "Not at all. Placed under local anaesthesia, most patients report it’s far more comfortable than expected, with minimal post-op discomfort.",
   },
   {
-    q: "Can root canal treatment be done in a single sitting?",
-    a: "Yes. With our advanced rotary endodontic equipment, most root canal cases can be completed in a single, painless sitting — saving you time and multiple visits.",
+    q: "Can root canal be done in a single sitting?",
+    a: "Yes. With advanced rotary endodontic equipment, most root canals are completed in a single, painless sitting.",
   },
   {
     q: "What are your clinic timings?",
-    a: "We are open Monday through Sunday from 10:30 AM to 8:00 PM. Walk-ins are welcome, but we recommend booking an appointment to avoid wait times.",
+    a: "Open Monday through Sunday, 10:30 AM to 8:00 PM. Walk-ins welcome — booking recommended to avoid wait times.",
   },
   {
     q: "Do you treat children?",
-    a: "Yes — we offer gentle, friendly dental care for children including cleanings, fillings, fluoride treatments and orthodontic evaluations. Dr. Aanchal is very patient with kids.",
+    a: "Yes — gentle, friendly dental care for children including cleanings, fillings, fluoride, and orthodontic evaluations.",
   },
   {
-    q: "What dental specializations are offered?",
-    a: "We offer four core specializations under one roof: Prosthodontics (crowns, bridges, full-mouth rehab), Implantology (dental implants), Endodontics (root canals) and Orthodontics (braces and aligners).",
+    q: "What specializations are offered?",
+    a: "Four under one roof: Prosthodontics, Implantology, Endodontics (RCT), and Orthodontics (braces & aligners).",
   },
   {
-    q: "How do I book an appointment?",
-    a: "You can book directly by calling +91 70097 65037, filling out the contact form on this page, or visiting our clinic at 143/9 Gaushala Road, Kishangarh, Vasant Kunj, New Delhi.",
+    q: "How do I book?",
+    a: "Call +91 70097 65037, use the contact form below, or visit us at 143/9 Gaushala Road, Kishangarh, Vasant Kunj.",
   },
 ];
 
@@ -43,62 +43,57 @@ export function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="py-20 lg:py-28 bg-background">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 text-sm font-semibold text-primary uppercase tracking-wider mb-3">
-            <HelpCircle className="h-4 w-4" />
-            FAQ
+    <section id="faq" className="py-16 sm:py-20 lg:py-32 bg-cream/30">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-10 sm:mb-12">
+          <div className="text-xs font-semibold text-primary uppercase tracking-[0.2em] mb-3">
+            ● Frequently asked
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-            Frequently asked questions
+          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight leading-[0.95] text-balance">
+            Quick <em className="italic text-primary">answers.</em>
           </h2>
-          <p className="mt-4 text-muted-foreground text-lg">
+          <p className="mt-3 sm:mt-4 text-muted-foreground text-base sm:text-lg">
             Everything you need to know before your visit.
           </p>
         </div>
 
-        <div className="flex flex-col gap-3">
+        <div className="flex flex-col gap-2">
           {FAQS.map((item, idx) => {
             const isOpen = open === idx;
             return (
               <motion.div
                 key={item.q}
-                initial={{ opacity: 0, y: 12 }}
+                initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.3, delay: idx * 0.03 }}
+                transition={{ duration: 0.25, delay: idx * 0.03 }}
                 className={`rounded-2xl border transition-colors ${
                   isOpen
-                    ? "border-primary/40 bg-primary/5"
-                    : "border-border bg-card hover:border-primary/30"
+                    ? "border-primary/30 bg-card shadow-sm"
+                    : "border-border bg-card/50 hover:bg-card hover:border-border"
                 }`}
               >
                 <button
                   type="button"
                   onClick={() => setOpen(isOpen ? null : idx)}
-                  className="w-full flex items-center justify-between gap-4 p-5 text-left"
+                  className="w-full flex items-center justify-between gap-3 sm:gap-4 p-4 sm:p-6 text-left"
                   aria-expanded={isOpen}
                 >
-                  <span className="font-semibold text-base sm:text-lg">
+                  <span className="font-display text-lg sm:text-xl lg:text-2xl leading-tight">
                     {item.q}
                   </span>
                   <span
-                    className={`grid place-items-center h-8 w-8 rounded-full shrink-0 transition-colors ${
+                    className={`grid place-items-center h-9 w-9 rounded-full shrink-0 transition-colors ${
                       isOpen
                         ? "bg-primary text-primary-foreground"
-                        : "bg-muted text-foreground"
+                        : "bg-secondary text-foreground"
                     }`}
                   >
-                    {isOpen ? (
-                      <Minus className="h-4 w-4" />
-                    ) : (
-                      <Plus className="h-4 w-4" />
-                    )}
+                    {isOpen ? <Minus className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
                   </span>
                 </button>
                 {isOpen && (
-                  <div className="px-5 pb-5 text-muted-foreground leading-relaxed">
+                  <div className="px-4 sm:px-6 pb-5 sm:pb-6 text-muted-foreground leading-relaxed text-sm sm:text-[15px] max-w-3xl">
                     {item.a}
                   </div>
                 )}

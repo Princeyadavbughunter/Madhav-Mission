@@ -1,23 +1,16 @@
 "use client";
 
 import { motion } from "framer-motion";
-import {
-  GraduationCap,
-  Award,
-  Stethoscope,
-  Users,
-  CheckCircle2,
-} from "lucide-react";
-import { buttonVariants } from "@/components/ui/button";
+import { ArrowUpRight, Award, CheckCircle2 } from "lucide-react";
 
-const credentials = [
+const CREDENTIALS = [
   "BDS, MDS (Prosthodontics & Implantology)",
   "Certified Implantologist",
-  "Specialist in full-mouth rehabilitation & smile design",
   "12+ years of clinical experience",
+  "Specialist in full-mouth rehab & smile design",
 ];
 
-const focusAreas = [
+const FOCUS = [
   "Dental Implants & Implant-supported Prosthesis",
   "Crowns, Bridges & Veneers",
   "Full-mouth Rehabilitation",
@@ -26,82 +19,81 @@ const focusAreas = [
 
 export function Doctors() {
   return (
-    <section id="doctor" className="py-20 lg:py-28 bg-background">
+    <section id="doctor" className="relative py-16 sm:py-20 lg:py-32 bg-background overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl mx-auto text-center mb-14">
-          <div className="text-sm font-semibold text-primary uppercase tracking-wider mb-3">
-            Meet Your Doctor
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-            Expert hands, caring heart
-          </h2>
-          <p className="mt-4 text-muted-foreground text-lg">
-            Your treatment is led by a qualified specialist — not delegated.
-          </p>
+        <div className="text-xs font-semibold text-primary uppercase tracking-[0.2em] mb-4">
+          ● Meet your doctor
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="grid lg:grid-cols-[1fr_1.3fr] gap-8 lg:gap-12 items-center rounded-3xl border border-border bg-card p-6 lg:p-10 shadow-sm"
-        >
-          <div className="relative aspect-[4/5] w-full max-w-sm mx-auto rounded-3xl overflow-hidden bg-muted">
-            <div
-              className="absolute inset-0 bg-cover bg-center"
-              style={{
-                backgroundImage: "url(/images/dr.jpg)",
-              }}
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent" />
-            <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-background/95 backdrop-blur p-3 flex items-center gap-3">
-              <div className="grid place-items-center h-10 w-10 rounded-full bg-primary text-primary-foreground">
-                <Award className="h-5 w-5" />
+        <div className="grid lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-stretch">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="lg:col-span-5 relative"
+          >
+            <div className="relative aspect-[4/5] rounded-3xl overflow-hidden bg-muted">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/dr.jpg"
+                alt="Dr. Aanchal Gupta, Prosthodontist & Implantologist"
+                className="absolute inset-0 w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-ink/65 via-ink/10 to-transparent" />
+
+              <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-background/95 backdrop-blur px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-foreground">
+                <Award className="h-3 w-3 text-primary" />
+                Specialist
               </div>
-              <div>
-                <div className="text-xs text-muted-foreground">Specialist</div>
-                <div className="text-sm font-semibold">
+
+              <div className="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-5 sm:right-5 text-background">
+                <div className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.18em] opacity-85">
+                  Lead Doctor & Founder
+                </div>
+                <div className="font-display text-3xl sm:text-4xl lg:text-5xl leading-[0.95] mt-1">
+                  Dr. Aanchal Gupta
+                </div>
+                <div className="mt-1.5 sm:mt-2 text-xs sm:text-sm opacity-90">
                   Prosthodontist & Implantologist
                 </div>
               </div>
             </div>
-          </div>
 
-          <div className="flex flex-col gap-5">
-            <div>
-              <div className="text-sm font-semibold text-primary uppercase tracking-wider mb-1">
-                Lead Doctor & Founder
-              </div>
-              <h3 className="text-3xl sm:text-4xl font-bold tracking-tight">
-                Dr. Aanchal Gupta
-              </h3>
-              <div className="flex items-center gap-2 mt-2 text-primary font-medium">
-                <Stethoscope className="h-4 w-4" />
-                Prosthodontist & Implantologist
-              </div>
-            </div>
+            <div
+              aria-hidden
+              className="hidden lg:block absolute -bottom-6 -right-6 -z-10 h-32 w-32 rounded-full bg-mint/40 blur-2xl"
+            />
+          </motion.div>
 
-            <p className="text-muted-foreground leading-relaxed">
-              With over 12 years of clinical experience, Dr. Aanchal Gupta is a
-              qualified specialist dedicated to delivering world-class dental
-              care. Her quality-focused approach and gentle technique have made
-              her a trusted name for dental implants, prosthetic rehab, and
-              cosmetic dentistry in Vasant Kunj.
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="lg:col-span-7 flex flex-col gap-5 sm:gap-6"
+          >
+            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[0.95] tracking-tight">
+              A specialist who{" "}
+              <em className="italic text-primary">listens.</em>
+            </h2>
+
+            <p className="text-base sm:text-lg text-muted-foreground leading-relaxed max-w-2xl">
+              With over a decade of clinical experience, Dr. Aanchal Gupta has
+              built her practice on three principles — clinical precision,
+              genuine warmth, and zero shortcuts. Whether it&apos;s a single
+              filling or a full-mouth reconstruction, you get the same
+              specialist-led attention.
             </p>
 
-            <div className="grid sm:grid-cols-2 gap-4">
+            <div className="grid sm:grid-cols-2 gap-6 mt-4">
               <div>
-                <div className="flex items-center gap-2 font-semibold text-sm mb-3">
-                  <GraduationCap className="h-4 w-4 text-primary" />
+                <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-primary mb-3">
                   Qualifications
                 </div>
-                <ul className="space-y-2">
-                  {credentials.map((c) => (
-                    <li
-                      key={c}
-                      className="flex items-start gap-2 text-sm text-muted-foreground"
-                    >
+                <ul className="space-y-2.5">
+                  {CREDENTIALS.map((c) => (
+                    <li key={c} className="flex items-start gap-2 text-sm text-foreground/80">
                       <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 shrink-0" />
                       {c}
                     </li>
@@ -109,16 +101,12 @@ export function Doctors() {
                 </ul>
               </div>
               <div>
-                <div className="flex items-center gap-2 font-semibold text-sm mb-3">
-                  <Users className="h-4 w-4 text-primary" />
+                <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-primary mb-3">
                   Focus Areas
                 </div>
-                <ul className="space-y-2">
-                  {focusAreas.map((c) => (
-                    <li
-                      key={c}
-                      className="flex items-start gap-2 text-sm text-muted-foreground"
-                    >
+                <ul className="space-y-2.5">
+                  {FOCUS.map((c) => (
+                    <li key={c} className="flex items-start gap-2 text-sm text-foreground/80">
                       <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 shrink-0" />
                       {c}
                     </li>
@@ -127,22 +115,25 @@ export function Doctors() {
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-3 pt-2">
+            <div className="flex flex-wrap gap-3 pt-3">
               <a
                 href="#contact"
-                className={buttonVariants({ size: "lg" })}
+                className="group inline-flex items-center gap-2 rounded-full bg-foreground text-background pl-5 pr-2 py-2 text-sm font-semibold hover:bg-primary transition-colors"
               >
-                Book a Consultation
+                Book a consultation
+                <span className="grid place-items-center h-8 w-8 rounded-full bg-background text-foreground">
+                  <ArrowUpRight className="h-4 w-4 transition-transform group-hover:rotate-45" />
+                </span>
               </a>
               <a
                 href="tel:+917009765037"
-                className={buttonVariants({ size: "lg", variant: "outline" })}
+                className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-5 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-colors"
               >
-                Call the Clinic
+                Call the clinic
               </a>
             </div>
-          </div>
-        </motion.div>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
