@@ -42,6 +42,7 @@ export function Footer() {
               <li><Link href="#services" className="hover:text-primary transition-colors">Services</Link></li>
               <li><Link href="#about" className="hover:text-primary transition-colors">Why Us</Link></li>
               <li><Link href="#doctor" className="hover:text-primary transition-colors">Doctor</Link></li>
+              <li><Link href="#transformations" className="hover:text-primary transition-colors">Results</Link></li>
               <li><Link href="#testimonials" className="hover:text-primary transition-colors">Reviews</Link></li>
               <li><Link href="#faq" className="hover:text-primary transition-colors">FAQ</Link></li>
               <li><Link href="#contact" className="hover:text-primary transition-colors">Contact</Link></li>

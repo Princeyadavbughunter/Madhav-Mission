@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { href: "#services", label: "Services" },
   { href: "#about", label: "Why Us" },
   { href: "#doctor", label: "Doctor" },
+  { href: "#transformations", label: "Results" },
   { href: "#testimonials", label: "Reviews" },
   { href: "#faq", label: "FAQ" },
   { href: "#contact", label: "Contact" },

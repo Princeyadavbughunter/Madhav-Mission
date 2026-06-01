@@ -44,3 +44,7 @@ next-env.d.ts
 /.claude
 /.idea
 /.vscode
+
+# raw source assets (clean copies live in /public/images/)
+/public/before after
+/public/clinic
