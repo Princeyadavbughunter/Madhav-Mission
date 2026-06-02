@@ -77,23 +77,23 @@ export default function OneRoofCare() {
                    style={{ background: 'radial-gradient(circle, var(--accent-pink) 0%, transparent 70%)' }} />
               <div className="relative flex -space-x-3">
                 {[
-                  "/images/doctor/sandeep singh.jpg",
-                  "/images/doctor/dr-priya-singh.webp",
-                  "/images/doctor/dr-akbar-ingaria.webp"
+                  "/images/dr.jpg",
+                  "/images/patient-smile.jpeg",
+                  "/images/smile-lady.jpeg"
                 ].map((img, i) => (
                   <div key={i} className="w-10 h-10 rounded-full border-2 border-[var(--brand-dark)] bg-gray-200 overflow-hidden">
-                    <Image src={img} alt="Expert" width={40} height={40} className="object-cover" />
+                    <Image src={img} alt="Patient" width={40} height={40} className="w-full h-full object-cover" />
                   </div>
                 ))}
               </div>
               <div className="relative flex-grow text-left ml-4">
                 <p className="text-xs text-[var(--accent-pink-soft)] font-bold uppercase tracking-wider">Trusted by</p>
-                <p className="text-sm font-medium">15,000+ Happy Patients</p>
+                <p className="text-sm font-medium">1,000+ Happy Patients</p>
               </div>
               <div className="w-px h-10 bg-white/10 hidden sm:block" />
               <div className="relative hidden sm:block text-right">
-                <p className="text-xs text-[var(--accent-pink-soft)] font-bold uppercase tracking-wider">Founded</p>
-                <p className="text-sm font-medium">14+ Years</p>
+                <p className="text-xs text-[var(--accent-pink-soft)] font-bold uppercase tracking-wider">Experience</p>
+                <p className="text-sm font-medium">12+ Years</p>
               </div>
             </div>
           </div>
