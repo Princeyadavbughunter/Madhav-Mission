@@ -49,7 +49,6 @@ export const branches: Record<string, BranchConfig> = {
       }
     ],
     clinicImages: [
-      { src: "/images/clinic-front.jpeg", alt: "Om Sai Dental Clinic Front" },
       { src: "/images/clinic-treatment1.jpeg", alt: "Treatment Room" },
       { src: "/images/clinic-treatment2.jpeg", alt: "Modern Treatment Suite" },
       { src: "/images/patient-smile.jpeg", alt: "Happy Patient" }

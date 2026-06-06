@@ -46,6 +46,34 @@ const TRANSFORMATION_ITEMS: Item[] = [
   },
   {
     type: 'transformation',
+    before: '/images/before-after/pair1-before.jpeg',
+    after: '/images/before-after/pair1-after.jpeg',
+    title: 'Full mouth crown & bridge',
+    description: ''
+  },
+  {
+    type: 'transformation',
+    before: '/images/before-after/pair2-before.jpeg',
+    after: '/images/before-after/pair2-after.jpeg',
+    title: 'All-on-implants full arch',
+    description: ''
+  },
+  {
+    type: 'transformation',
+    before: '/images/before-after/pair3-before.jpeg',
+    after: '/images/before-after/pair3-after.jpeg',
+    title: 'Front teeth replacement',
+    description: ''
+  },
+  {
+    type: 'transformation',
+    before: '/images/before-after/pair4-before.jpeg',
+    after: '/images/before-after/pair4-after.jpeg',
+    title: 'Complete denture smile',
+    description: ''
+  },
+  {
+    type: 'transformation',
     before: '/images/ba1-before.jpeg',
     after: '/images/ba1-after.jpeg',
     title: 'Smile Makeover',
@@ -145,8 +173,23 @@ export default function RealTransformations() {
     lastInteractionTime.current = Date.now();
   };
 
-  // Double the items for seamless loop
-  const allItems = [...TRANSFORMATION_ITEMS, ...TRANSFORMATION_ITEMS];
+  // Flatten into individual full-bleed slides (before & after become separate cards)
+  const slides = TRANSFORMATION_ITEMS.flatMap((item) => {
+    if (item.type === 'kids') {
+      return [{ src: item.image, label: item.badge, title: item.title }];
+    }
+    if (item.before) {
+      return [
+        { src: item.before, label: 'Before', title: item.title },
+        { src: item.after, label: 'After', title: item.title },
+      ];
+    }
+    const label = item.badgeText === 'none' ? '' : (item.badgeText || 'Result');
+    return [{ src: item.after, label, title: item.title }];
+  });
+
+  // Double the slides for seamless loop
+  const allItems = [...slides, ...slides];
 
   return (
     <section className="relative py-20 md:py-32 overflow-hidden" id="transformations">
@@ -198,54 +241,31 @@ export default function RealTransformations() {
             onDrag={handleDrag}
             onDragEnd={() => { lastInteractionTime.current = Date.now(); }}
           >
-            {allItems.map((item, idx) => (
-              <div 
-                key={`${item.title}-${idx}`} 
-                className="flex-shrink-0 w-[240px] md:w-[340px]"
+            {allItems.map((slide, idx) => (
+              <div
+                key={`${slide.title}-${slide.label}-${idx}`}
+                className="flex-shrink-0 w-[260px] md:w-[320px] aspect-[3/4]"
                 onDragStart={(e) => e.preventDefault()} // Prevent native ghost image
-                onClick={() => {
-                  // Prevent click if we were dragging (standard UI pattern)
-                  if (!lastInteractionTime.current || Date.now() - lastInteractionTime.current < 100) {
-                    // Actual click logic here if needed
-                  }
-                }}
               >
-                <div className="bg-white rounded-[24px] depth-stack card-3d-tilt border border-white/80 overflow-hidden h-full group select-none pointer-events-none md:pointer-events-auto flex flex-col">
-                  <div className="p-3 md:p-4 flex flex-col flex-grow">
-                    <div className="relative aspect-square rounded-[18px] overflow-hidden bg-gray-50 mb-0 border border-gray-50 shadow-inner">
-                      {item.type === 'transformation' ? (
-                        item.before ? (
-                          <div className="grid grid-cols-2 h-full gap-0.5">
-                            <div className="relative h-full overflow-hidden bg-white">
-                              <Image draggable={false} src={item.before} alt="Before" fill className="object-contain p-1 group-hover:scale-110 transition-transform duration-1000" sizes="(max-width: 768px) 240px, 340px" quality={100} priority={idx < 3} />
-                              <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-black text-[10px] px-3 py-1 rounded-full font-poppins font-bold uppercase tracking-wider shadow-sm z-10">Before</div>
-                            </div>
-                            <div className="relative h-full overflow-hidden bg-white">
-                              <Image draggable={false} src={item.after} alt="After" fill className="object-contain p-1 group-hover:scale-110 transition-transform duration-1000" sizes="(max-width: 768px) 240px, 340px" quality={100} priority={idx < 3} />
-                              <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-black text-[10px] px-3 py-1 rounded-full font-poppins font-bold uppercase tracking-wider shadow-sm z-10">After</div>
-                            </div>
-                          </div>
-                        ) : (
-                          <div className="relative h-full bg-white">
-                            <Image draggable={false} src={item.after} alt={item.title} fill className="object-contain p-1 group-hover:scale-110 transition-transform duration-1000" sizes="(max-width: 1024px) 480px, 680px" quality={100} priority={idx < 3} />
-                            {item.badgeText !== 'none' && (
-                              <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-black text-[10px] px-3 py-1 rounded-full font-poppins font-bold uppercase tracking-wider shadow-sm z-10">
-                                {item.badgeText || 'Result'}
-                              </div>
-                            )}
-                          </div>
-                        )
-                      ) : (
-                        <div className="relative h-full bg-white">
-                          <Image draggable={false} src={item.image} alt={item.title} fill className="object-contain p-4 group-hover:scale-110 transition-transform duration-1000" sizes="(max-width: 1024px) 480px, 680px" quality={100} priority={idx < 3} />
-                          <div className="absolute top-3 right-3 bg-white text-black text-[10px] px-3 py-1 rounded-full font-poppins font-bold uppercase tracking-wider shadow-lg z-10">{item.badge}</div>
-                        </div>
-                      )}
+                <div className="relative w-full h-full rounded-[24px] overflow-hidden depth-stack card-3d-tilt border border-white/80 bg-gray-100 group select-none pointer-events-none md:pointer-events-auto">
+                  <Image
+                    draggable={false}
+                    src={slide.src}
+                    alt={slide.title}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-1000"
+                    sizes="(max-width: 768px) 260px, 320px"
+                    quality={100}
+                    priority={idx < 4}
+                  />
+                  {slide.label && (
+                    <div className="absolute top-3 left-3 bg-[var(--brand-teal)] text-white text-[11px] px-3 py-1 rounded-full font-poppins font-bold uppercase tracking-wider shadow-lg z-10">
+                      {slide.label}
                     </div>
-                  </div>
-                  <div className="bg-gradient-to-r from-[var(--brand-teal)] via-[var(--brand-teal-dark)] to-[var(--accent-pink)] py-4 px-4 mt-auto">
-                    <h4 className="text-white font-poppins font-bold text-sm md:text-base text-center tracking-wide leading-snug">
-                      {item.title}
+                  )}
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent px-4 pt-12 pb-4 z-10">
+                    <h4 className="text-white font-poppins font-bold text-sm md:text-base leading-snug">
+                      {slide.title}
                     </h4>
                   </div>
                 </div>
