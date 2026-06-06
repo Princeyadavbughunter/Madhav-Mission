@@ -93,22 +93,15 @@ export default function HeroSection({ onBookAppointment, branch }: HeroSectionPr
       </div>
 
       <div className="md:flex md:items-center md:justify-center md:gap-16 md:mb-12 max-w-5xl mx-auto fade-up stagger-1">
-        {/* Hero video with 3D tilt + gradient ring */}
+        {/* Hero implant visual with 3D tilt + gradient ring */}
         <div className="relative rounded-3xl aspect-[9/16] md:aspect-auto md:h-[500px] md:w-[300px] mx-auto md:mx-0 mb-8 md:mb-0 md:flex-initial overflow-hidden shadow-2xl ring-4 ring-white ring-offset-2 ring-offset-teal-50/50 card-3d-tilt">
-          <div className="bg-black w-full h-full flex items-center justify-center shimmer-effect">
-            <video
-              className="w-full h-full object-cover scale-105"
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="metadata"
-              poster={branch?.doctors[0].image || "/images/hero.png"}
-              key={branch?.heroVideo}
-            >
-              <source src={branch?.heroVideo || "/videos/herovedio.mp4"} type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
+          <div className="bg-gradient-to-br from-white via-[#eaf6fa] to-[#d7eef5] w-full h-full flex items-center justify-center">
+            <img
+              src="/images/implant/single.png"
+              alt="Dental implant — natural-looking permanent tooth replacement"
+              className="w-full h-full object-contain p-6 drop-shadow-xl"
+              loading="eager"
+            />
           </div>
           {/* Corner glow accent */}
           <div aria-hidden className="absolute -top-6 -right-6 w-24 h-24 rounded-full blur-2xl opacity-50 pointer-events-none"

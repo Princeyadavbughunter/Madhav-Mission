@@ -25,6 +25,27 @@ type Item = TransformationItem | KidsItem;
 const TRANSFORMATION_ITEMS: Item[] = [
   {
     type: 'transformation',
+    after: '/images/before-after/anterior-crowns.jpeg',
+    title: 'Anterior crowns for smile correction',
+    description: '',
+    badgeText: 'none'
+  },
+  {
+    type: 'transformation',
+    after: '/images/before-after/anterior-smile-design.jpeg',
+    title: 'Anterior smile design',
+    description: '',
+    badgeText: 'none'
+  },
+  {
+    type: 'transformation',
+    after: '/images/before-after/denture-change.jpeg',
+    title: 'Before after of denture change. color and fit was not good of old denture',
+    description: '',
+    badgeText: 'none'
+  },
+  {
+    type: 'transformation',
     before: '/images/ba1-before.jpeg',
     after: '/images/ba1-after.jpeg',
     title: 'Smile Makeover',
@@ -223,7 +244,7 @@ export default function RealTransformations() {
                     </div>
                   </div>
                   <div className="bg-gradient-to-r from-[var(--brand-teal)] via-[var(--brand-teal-dark)] to-[var(--accent-pink)] py-4 px-4 mt-auto">
-                    <h4 className="text-white font-poppins font-bold text-base md:text-lg text-center uppercase tracking-wide truncate">
+                    <h4 className="text-white font-poppins font-bold text-sm md:text-base text-center tracking-wide leading-snug">
                       {item.title}
                     </h4>
                   </div>
