@@ -25,27 +25,6 @@ type Item = TransformationItem | KidsItem;
 const TRANSFORMATION_ITEMS: Item[] = [
   {
     type: 'transformation',
-    after: '/images/before-after/anterior-crowns.jpeg',
-    title: 'Anterior crowns for smile correction',
-    description: '',
-    badgeText: 'none'
-  },
-  {
-    type: 'transformation',
-    after: '/images/before-after/anterior-smile-design.jpeg',
-    title: 'Anterior smile design',
-    description: '',
-    badgeText: 'none'
-  },
-  {
-    type: 'transformation',
-    after: '/images/before-after/denture-change.jpeg',
-    title: 'Before after of denture change. color and fit was not good of old denture',
-    description: '',
-    badgeText: 'none'
-  },
-  {
-    type: 'transformation',
     before: '/images/before-after/pair1-before.jpeg',
     after: '/images/before-after/pair1-after.jpeg',
     title: 'Full mouth crown & bridge',
@@ -74,48 +53,10 @@ const TRANSFORMATION_ITEMS: Item[] = [
   },
   {
     type: 'transformation',
-    before: '/images/ba1-before.jpeg',
-    after: '/images/ba1-after.jpeg',
-    title: 'Smile Makeover',
-    description: 'Crowns for stained, gappy teeth'
-  },
-  {
-    type: 'transformation',
-    before: '/images/ba2-before.jpeg',
-    after: '/images/ba2-after.jpeg',
-    title: 'Anterior Correction',
-    description: 'Precision-fit crowns for damaged front teeth'
-  },
-  {
-    type: 'transformation',
     before: '/images/ba3-before.jpeg',
     after: '/images/ba3-after.jpeg',
     title: 'Cleaning & Restoration',
     description: 'Professional clean-up for a healthy finish'
-  },
-  {
-    type: 'transformation',
-    after: '/images/smile-lady.jpeg',
-    title: 'Aesthetic Results',
-    description: 'Premium smile redesign'
-  },
-  {
-    type: 'transformation',
-    after: '/images/smile-closeup.jpeg',
-    title: 'Precision Correction',
-    description: 'Healthy, beautiful alignment'
-  },
-  {
-    type: 'transformation',
-    after: '/images/smile-patient.jpeg',
-    title: 'Total Transformation',
-    description: 'Expert clinical outcome'
-  },
-  {
-    type: 'transformation',
-    after: '/images/patient-smile.jpeg',
-    title: 'Confidence Restored',
-    description: 'Real patient, real result'
   }
 ];
 

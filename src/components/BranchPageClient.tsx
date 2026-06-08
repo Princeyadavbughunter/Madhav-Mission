@@ -11,7 +11,6 @@ import OneRoofCare from "@/components/OneRoofCare";
 import ServiceHighlights from "@/components/ServiceHighlights";
 import FAQSection from "@/components/FAQSection";
 import RealTransformations from "@/components/RealTransformations";
-import ClinicPhotos from "@/components/ClinicPhotos";
 import GoogleReviews from "@/components/GoogleReviews";
 import CTABox from "@/components/CTABox";
 import Footer from "@/components/Footer";
@@ -140,7 +139,6 @@ export default function BranchPageClient({ branch }: BranchPageClientProps) {
         <RealTransformations />
         <div className="h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent max-w-4xl mx-auto opacity-50" />
         <FAQSection />
-        <ClinicPhotos onBookAppointment={openPopup} branch={branch} />
         <GoogleReviews branch={branch} />
         <CTABox onBookAppointment={openPopup} branch={branch} />
         <Footer branch={branch} />
