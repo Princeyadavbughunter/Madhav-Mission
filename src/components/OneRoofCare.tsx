@@ -52,7 +52,7 @@ export default function OneRoofCare() {
               All Treatments Under <span className="text-gradient-logo">One Roof</span>
             </h2>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-              No more searching for different specialists across the city. From routine checkups to complex digital implants and specialized orthodontics, we provide comprehensive care managed entirely within our advanced facilities.
+              No more searching for different specialists across Hyderabad. From routine checkups to complex digital implants, full-mouth rehabilitation and pediatric care, our implantologist, endodontist, orthodontist and maxillofacial specialists work together within one advanced facility.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-6 mb-10">
@@ -77,7 +77,7 @@ export default function OneRoofCare() {
                    style={{ background: 'radial-gradient(circle, var(--accent-pink) 0%, transparent 70%)' }} />
               <div className="relative flex -space-x-3">
                 {[
-                  "/images/dr.jpg",
+                  "/images/smile-patient.jpeg",
                   "/images/patient-smile.jpeg",
                   "/images/smile-lady.jpeg"
                 ].map((img, i) => (
@@ -93,7 +93,7 @@ export default function OneRoofCare() {
               <div className="w-px h-10 bg-white/10 hidden sm:block" />
               <div className="relative hidden sm:block text-right">
                 <p className="text-xs text-[var(--accent-pink-soft)] font-bold uppercase tracking-wider">Experience</p>
-                <p className="text-sm font-medium">12+ Years</p>
+                <p className="text-sm font-medium">16+ Years</p>
               </div>
             </div>
           </div>

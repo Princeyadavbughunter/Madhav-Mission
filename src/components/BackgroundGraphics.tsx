@@ -4,7 +4,7 @@ import React from 'react';
 
 /**
  * Layered decorative background with brand gradient mesh, floating blobs
- * in teal + pink (matching the Om Sai logo), soft noise, and a grid
+ * in teal + pink (matching the brand logo), soft noise, and a grid
  * pattern at very low opacity for depth.
  */
 export default function BackgroundGraphics() {

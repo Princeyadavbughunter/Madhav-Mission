@@ -32,7 +32,7 @@ export default function Header({ onBookAppointment, branch }: HeaderProps) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const locationName = branch ? branch.name : "Vasant Kunj";
+  const locationName = branch ? branch.name : "Hyderabad";
   const primaryPhone = branch ? branch.contact.phones[0] : "";
 
   return (
@@ -43,16 +43,16 @@ export default function Header({ onBookAppointment, branch }: HeaderProps) {
         <div className="flex items-center gap-4 md:gap-8">
           <div className="flex items-center">
             <Image
-              src="/images/logoom.jpeg"
-              alt="Om Sai Dental & Implant Center"
+              src="/images/logo-balaji.jpeg"
+              alt="Balaji's Best Dental – Infinity Implant Studio"
               width={64}
               height={64}
               className="h-12 md:h-14 w-12 md:w-14 rounded-lg object-cover"
               priority
             />
             <div className="ml-2.5 hidden sm:flex flex-col leading-tight">
-              <span className="text-sm md:text-base font-bold tracking-tight text-gray-900">Om Sai Dental</span>
-              <span className="text-[9px] md:text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--brand-teal-deep)]">& Implant Center</span>
+              <span className="text-sm md:text-base font-bold tracking-tight text-gray-900">Balaji&apos;s Best Dental</span>
+              <span className="text-[9px] md:text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--brand-teal-deep)]">Infinity Implant Studio</span>
             </div>
           </div>
           <a 
@@ -61,7 +61,7 @@ export default function Header({ onBookAppointment, branch }: HeaderProps) {
             rel="noopener noreferrer"
             className="hidden lg:block group/loc hover:opacity-80 transition-opacity"
           >
-            <p className="text-[10px] uppercase tracking-[0.2em] font-bold text-gray-400 mb-0.5 group-hover/loc:text-[#3fb6e2] transition-colors">Location</p>
+            <p className="text-[10px] uppercase tracking-[0.2em] font-bold text-gray-400 mb-0.5 group-hover/loc:text-[#22468c] transition-colors">Location</p>
             <p className="text-xs font-semibold text-gray-700 flex items-center gap-1">
               {locationName}
               <span className="text-[10px] opacity-0 group-hover/loc:opacity-100 transition-opacity">↗</span>
@@ -72,7 +72,7 @@ export default function Header({ onBookAppointment, branch }: HeaderProps) {
         <div className="flex items-center gap-4 md:gap-8">
           <div className="hidden sm:block text-right">
             <p className="text-[10px] uppercase tracking-[0.2em] font-bold text-gray-400 mb-0.5">Call Specialist</p>
-            <a href={`tel:${primaryPhone.replace(/\s/g, '')}`} className="text-sm font-bold text-[#485b51] hover:text-[#3fb6e2] transition-colors">
+            <a href={`tel:${primaryPhone.replace(/\s/g, '')}`} className="text-sm font-bold text-[#142c57] hover:text-[#22468c] transition-colors">
               {primaryPhone}
             </a>
           </div>

@@ -10,7 +10,7 @@ import DoctorProfile from "@/components/DoctorProfile";
 import OneRoofCare from "@/components/OneRoofCare";
 import ServiceHighlights from "@/components/ServiceHighlights";
 import FAQSection from "@/components/FAQSection";
-import RealTransformations from "@/components/RealTransformations";
+import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 import GoogleReviews from "@/components/GoogleReviews";
 import CTABox from "@/components/CTABox";
 import Footer from "@/components/Footer";
@@ -136,7 +136,7 @@ export default function BranchPageClient({ branch }: BranchPageClientProps) {
         <DoctorProfile onBookAppointment={openPopup} branch={branch} />
         <OneRoofCare />
         <ServiceHighlights />
-        <RealTransformations />
+        <BeforeAfterSlider />
         <div className="h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent max-w-4xl mx-auto opacity-50" />
         <FAQSection />
         <GoogleReviews branch={branch} />

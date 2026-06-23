@@ -11,7 +11,7 @@ interface ClinicPhotosProps {
 
 export default function ClinicPhotos({ onBookAppointment, branch }: ClinicPhotosProps) {
   const clinicImages = branch?.clinicImages || [];
-  const address = branch ? branch.contact.address : "Vasant Kunj";
+  const address = branch ? branch.contact.address : "Hyderabad";
 
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const isOpen = lightboxIndex !== null;

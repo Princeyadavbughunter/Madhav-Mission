@@ -26,26 +26,26 @@ export type BranchConfig = {
   };
   heroTitle: string;
   heroVideo: string;
-  reviews: { name: string; initials: string; date: string; review: string }[];
+  reviews: { name: string; initials: string; title: string; review: string; meta: string }[];
 };
 
 export const branches: Record<string, BranchConfig> = {
-  vasantkunj: {
-    slug: 'vasantkunj',
-    name: 'Vasant Kunj',
+  hyderabad: {
+    slug: 'hyderabad',
+    name: 'Hyderabad',
     doctors: [
       {
-        name: "Dr. Aanchal Gupta",
-        title: "B.D.S., M.D.S. — Prosthodontist & Implantologist",
-        image: "/images/dr.jpg",
-        description: "Dr. Aanchal Gupta is a qualified Prosthodontist & Implantologist with over 12 years of clinical experience. She founded Om Sai Dental & Implant Center to bring specialist-led, painless, and affordable dental care to Vasant Kunj, New Delhi. Her quality-focused approach and gentle technique have made her a trusted name for dental implants, prosthetic rehab and cosmetic dentistry across South Delhi.",
+        name: "Dr. Balaji Gupta",
+        title: "Implantologist — Multi-Specialty Advanced Implant Dentistry",
+        image: "/images/dr-balaji.jpeg",
+        description: "Dr. Balaji Gupta is a specialist Implantologist with over 16 years of clinical experience in advanced implant dentistry. He leads Balaji's Best Dental – Infinity Implant Studio in Jeedimetla, Hyderabad, as a technology-driven, specialist-led centre offering immediate-loading implants, full-mouth rehabilitation and painless, sedation-assisted treatment — supported by in-house CBCT and a fully digital workflow.",
         highlights: [
-          "MDS Prosthodontics & Implantology",
-          "Certified Implantologist",
-          "Specialist in full-mouth rehab & smile design",
-          "12+ years of clinical experience"
+          "16+ years in advanced implant dentistry",
+          "Immediate loading implants — fixed teeth in 3 days",
+          "In-house CBCT & intraoral scanner",
+          "Sedation dentistry for painless treatment"
         ],
-        footer: "Every treatment is personally planned and delivered by Dr. Aanchal — never delegated. She treats every patient like family, with transparent advice and lasting results."
+        footer: "Every implant case is personally planned by Dr. Balaji using a fully digital workflow — backed by a multi-specialty team of endodontists, orthodontists, pediatric and maxillofacial specialists, all under one roof."
       }
     ],
     clinicImages: [
@@ -54,55 +54,46 @@ export const branches: Record<string, BranchConfig> = {
       { src: "/images/patient-smile.jpeg", alt: "Happy Patient" }
     ],
     contact: {
-      phones: ["+91 70097 65037"],
-      timings: "Monday–Sunday, 10:30 AM – 8:00 PM",
-      address: "143/9, Gaushala Road, Kishangarh, Vasant Kunj, New Delhi - 110070",
-      email: "Omsaidental.143.9@gmail.com",
-      googleMapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.6499543149203!2d77.1676541!3d28.5201776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1fa0c44c3d19%3A0x3f01bf743317eced!2sOm%20Sai%20Dental%20%26%20Implant%20Centre%20%E2%80%93%20Dentist%20Near%20Me%20South%20Delhi!5e0!3m2!1sen!2sin!4v1779364461101!5m2!1sen!2sin",
-      googleMapsLink: "https://www.google.com/maps/place/Om+Sai+Dental+%26+Implant+Centre+%E2%80%93+Dentist+Near+Me+South+Delhi/@28.5201776,77.1676541,17z"
+      phones: ["+91 90590 37661"],
+      timings: "Mon–Sat: 8 AM – 9 PM · Sun: 10 AM – 1 PM",
+      address: "GLR Enclave, Opp. NCL Godavari Apartments | Beside TNR School, Jeedimetla Pipeline Road | Hyderabad – 500067",
+      email: "balajibestdentalc@gmail.com",
+      googleMapEmbed: "https://www.google.com/maps?q=Balaji%27s%20Best%20Dental%20Infinity%20Implant%20Studio%2C%20Jeedimetla%20Pipeline%20Road%2C%20Hyderabad%20500067&output=embed",
+      googleMapsLink: "https://www.google.com/maps/search/?api=1&query=Balaji%27s%20Best%20Dental%20Infinity%20Implant%20Studio%2C%20Jeedimetla%2C%20Hyderabad"
     },
     usps: [
-      "Specialist-led treatments",
-      "Painless implants & RCT",
-      "No-cost EMI available",
-      "Advanced technology & sterilization",
-      "All specializations under one roof"
+      "Immediate loading implants — fixed teeth in 3 days",
+      "Painless treatment with sedation dentistry",
+      "In-house CBCT & digital implant workflow",
+      "Multi-specialty specialists under one roof",
+      "Specialist-led implantology — 16+ years"
     ],
     pricing: {
-      implant: "₹30,000 onwards*"
+      implant: "₹40,000 onwards*"
     },
-    heroTitle: "Premium Painless Dentistry in Vasant Kunj",
-    heroVideo: "/images/om%20saicliNIC1.mp4",
+    heroTitle: "Restore Your Smile with Advanced Dental Implants in Hyderabad",
+    heroVideo: "/implant.mp4",
     reviews: [
       {
-        name: "Priya Sharma",
-        initials: "PS",
-        date: "Recent",
-        review: "Got my dental implants done by Dr. Aanchal — completely painless and the results look so natural. She’s a true specialist who explains every step and never rushes."
+        name: "Dusari Pavan Kumar",
+        initials: "D",
+        title: "Highly Recommended Dentist!",
+        meta: "Local Guide · 5 reviews · 10 photos · 5 months ago",
+        review: "I would like to sincerely appreciate Dr. Balaji for his excellent dental care. He is extremely polite, caring, and very skilled, especially when it comes to dental implants. My wife recently underwent an implant procedure at his clinic, and the entire experience was smooth and comfortable. The treatment was done with great expertise, and she recovered well without any issues. Another big advantage is that Dr. Balaji ensures minimal visits and shorter treatment duration compared to many other hospitals, which really helped us. Overall, we are very happy with the service and strongly recommend Dr. Balaji for anyone looking for a reliable and expert dentist."
       },
       {
-        name: "Rajeev Khanna",
-        initials: "RK",
-        date: "Recent",
-        review: "Best dental clinic in the area. Spotless, friendly, and the no-cost EMI option made implant treatment affordable for me. Highly recommend Om Sai Dental."
+        name: "Srilakshmi Cherukuri",
+        initials: "S",
+        title: "One Stop Solution for All Dental Problems",
+        meta: "Local Guide · 8 reviews · 2 months ago",
+        review: "I got my implant placement done by Dr. Balaji garu in a very comfortable and painless way. He is extremely good, caring and very skilled especially with dental implants. I would like to sincerely thank Dr Balaji sir for his excellent dental care. My 2 kids underwent aligner treatment in this clinic — the experience was excellent. The staff will do good follow up at our comfortable time. Overall, we are happy with the service and strongly recommend Balaji Dental Clinic for various dental problems."
       },
       {
-        name: "Meera Patel",
-        initials: "MP",
-        date: "Recent",
-        review: "My kids actually look forward to dental visits now! Dr. Aanchal is amazing with children — patient, gentle, and very thorough."
-      },
-      {
-        name: "Suresh Iyer",
-        initials: "SI",
-        date: "Recent",
-        review: "Root canal done in a single sitting. Zero pain, fair pricing, very professional. Modern equipment and a calm, hygienic atmosphere throughout."
-      },
-      {
-        name: "Neha Gupta",
-        initials: "NG",
-        date: "Recent",
-        review: "My smile makeover gave me so much confidence. Dr. Aanchal really listens — quality work, every step of the way. The crowns look completely natural."
+        name: "Ashwin Tanneru",
+        initials: "A",
+        title: "Best Experience",
+        meta: "5 reviews · 7 photos · 5 months ago",
+        review: "I couldn't be happier with my dental implant experience at Dr Balaji Best Dental clinic. From my very first visit, the doctor Balaji and team made me feel completely at ease with their friendly attitude and clear communication. Every stage of the process — consultation, surgery, and aftercare — was handled with the utmost professionalism and skill. The procedure was smooth and virtually painless. I was amazed at how precise and gentle the implant process was, and the recovery was much quicker than I expected. My new implant looks and feels incredibly natural, giving me back my confidence to smile. A big thank you to Dr Balaji and the entire team for their outstanding care and attention to detail. Truly a 5-star experience!"
       }
     ]
   }

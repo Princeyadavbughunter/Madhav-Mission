@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { branches } from '@/config/branch-configs';
@@ -11,9 +10,9 @@ export default function ThankYouPage() {
   const branch = branches[slug];
 
   const doctor = branch?.doctors?.[0];
-  const primaryPhone = branch?.contact.phones[0] || '+91 98215 28338';
+  const primaryPhone = branch?.contact.phones[0] || '+91 90590 37661';
   const phoneTel = primaryPhone.replace(/\s/g, '');
-  const branchName = branch?.name || 'Om Sai Dental & Implant Center';
+  const branchName = branch?.name || "Balaji's Best Dental – Infinity Implant Studio";
 
   return (
     <div className="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
@@ -29,27 +28,16 @@ export default function ThankYouPage() {
 
         <div className="p-6 md:p-8">
           {doctor && (
-            <div className="flex flex-col md:flex-row items-center gap-8 mb-8">
-              <div className="w-48 h-48 relative rounded-full overflow-hidden border-4 border-gray-200 flex-shrink-0">
-                <Image
-                  src={doctor.image}
-                  alt={doctor.name}
-                  fill
-                  className="object-cover object-top"
-                  sizes="(max-width: 768px) 192px, 192px"
-                />
-              </div>
-              <div className="text-center md:text-left">
-                <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">
-                  {doctor.name}
-                </h2>
-                <p className="text-[var(--brand-teal)] font-medium mb-4">
-                  {doctor.title}
-                </p>
-                <p className="text-gray-600 max-w-lg">
-                  Our team at <strong>{branchName}</strong> will review your request and call you on the number you provided to confirm the details. Meanwhile, feel free to explore more about our services.
-                </p>
-              </div>
+            <div className="text-center mb-8">
+              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">
+                {doctor.name}
+              </h2>
+              <p className="text-[var(--brand-teal)] font-medium mb-4">
+                {doctor.title}
+              </p>
+              <p className="text-gray-600 max-w-lg mx-auto">
+                Our team at <strong>Balaji&apos;s Best Dental – Infinity Implant Studio</strong> will review your request and call you on the number you provided to confirm the details. Meanwhile, feel free to explore more about our services.
+              </p>
             </div>
           )}
 
@@ -97,14 +85,12 @@ export default function ThankYouPage() {
               </svg>
               Call Now: {primaryPhone}
             </a>
-            {branch && (
-              <Link
-                href={`/${branch.slug}`}
-                className="inline-flex justify-center items-center px-6 py-3 bg-white text-[var(--brand-teal-deep)] border-2 border-[var(--brand-teal)]/30 font-medium rounded-lg hover:bg-[var(--brand-teal)]/5 transition-colors gap-2"
-              >
-                Back to {branchName}
-              </Link>
-            )}
+            <Link
+              href="/"
+              className="inline-flex justify-center items-center px-6 py-3 bg-white text-[var(--brand-teal-deep)] border-2 border-[var(--brand-teal)]/30 font-medium rounded-lg hover:bg-[var(--brand-teal)]/5 transition-colors gap-2"
+            >
+              Back to Home
+            </Link>
           </div>
         </div>
       </div>

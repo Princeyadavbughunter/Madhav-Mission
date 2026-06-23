@@ -13,18 +13,18 @@ export default function WhyChooseUs({ branch }: WhyChooseUsProps) {
     },
     {
       icon: "💝",
-      title: "Patient First Approach",
-      desc: "We prioritize your comfort and well-being, tailoring every treatment plan to meet your unique needs and ensure a stress-free, painless experience.",
+      title: "Painless Sedation Dentistry",
+      desc: "We prioritise your comfort with sedation-assisted treatment, so even complex implant surgery is calm, stress-free and completely painless.",
     },
     {
       icon: "🏥",
-      title: "Everything Under One Roof",
-      desc: "From basic consultations to advanced implants and specialized orthodontics, we provide all treatments seamlessly under one roof.",
+      title: "Multi-Specialty Under One Roof",
+      desc: "Implantologist, endodontist, orthodontist, pediatric and maxillofacial specialists — your entire family's care handled in one place.",
     },
     {
       icon: "🔬",
-      title: "Advanced Technological Solutions",
-      desc: "We use modern dental infrastructure and advanced techniques to guarantee highly affordable and completely painless care.",
+      title: "In-House CBCT & Digital Workflow",
+      desc: "Every implant is planned with in-house CBCT imaging and an intraoral scanner for precise, predictable, technology-driven results.",
     },
   ];
 
@@ -40,10 +40,10 @@ export default function WhyChooseUs({ branch }: WhyChooseUsProps) {
         <div className="text-center md:text-left mb-12 fade-up">
           <span className="inline-flex items-center gap-2 badge-pink px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-[0.2em] mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-white/90" />
-            Why Om Sai
+            Why Balaji&apos;s Best
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight mb-4">
-            Why Choose <span className="text-gradient-logo">Om Sai Dental & Implant Center</span>
+            Why Choose <span className="text-gradient-logo">Balaji&apos;s Best Dental – Infinity Implant Studio</span>
           </h2>
           <div className="w-16 h-0.5 bg-gradient-to-r from-[var(--accent-pink)] to-[var(--brand-teal)] rounded-full mx-auto md:mx-0" />
         </div>

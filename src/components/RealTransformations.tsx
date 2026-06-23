@@ -155,7 +155,7 @@ export default function RealTransformations() {
               Real Smiles, <span className="text-gradient-logo">Real Transformations</span>
             </h2>
             <p className="text-gray-500 max-w-2xl mx-auto text-lg md:text-xl font-poppins font-light leading-relaxed">
-              From expert orthodontic corrections to gentle kids&apos; care, see the impact of professional dentistry.
+              From single-tooth implants to full-mouth rehabilitation, see the impact of specialist-led implant dentistry.
             </p>
           </motion.div>
         </div>

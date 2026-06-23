@@ -3,51 +3,51 @@ import Image from "next/image";
 export default function ServiceHighlights() {
   const serviceData = [
     {
-      title: "Invisalign & Clear Aligners",
-      image: "/images/ortho/invisalign_3d.png",
+      title: "Immediate Loading Implants",
+      image: "/images/implant/all_in.png",
       description:
-        "The world's most advanced clear aligner system. Get a perfect smile without wires or brackets.",
+        "Get fixed teeth in as little as 3 days. Immediate-loading implants restore your smile and bite in a single, precisely planned visit.",
       benefits: [
-        "Virtually invisible treatment",
-        "Removable & easy to clean",
-        "iTero Digital Scanning",
-        "Starting from ₹90,000",
+        "Fixed teeth in 3 days",
+        "CBCT-guided placement",
+        "Painless, sedation-assisted",
+        "Immediate function & confidence",
       ],
     },
     {
-      title: "Cosmetic Smile Redesign",
-      image: "/images/Aesthetic.jpg.webp",
+      title: "Single Tooth Implants",
+      image: "/images/implant/single.png",
       description:
-        "Transform your smile with our premium cosmetic solutions, including porcelain veneers, composite bonding, and professional whitening.",
+        "Replace a missing tooth with a permanent, natural-looking implant that protects neighbouring teeth and feels just like your own.",
       benefits: [
-        "Digital Smile Design",
-        "Stain-resistant veneers",
-        "Correction of chips & gaps",
-        "Natural, radiant results",
+        "Looks & feels natural",
+        "Preserves adjacent teeth",
+        "Titanium-grade durability",
+        "Digital impression workflow",
+      ],
+    },
+    {
+      title: "Multiple & Bridge Implants",
+      image: "/images/implant/Multiple.png",
+      description:
+        "Implant-supported bridges replace several missing teeth with a strong, stable solution — no slipping dentures, no compromise.",
+      benefits: [
+        "Replace multiple teeth",
+        "Implant-supported bridges",
+        "Stable, secure chewing",
+        "Long-term reliability",
       ],
     },
     {
       title: "Full Mouth Rehabilitation",
-      image: "/images/implant/all_in.png",
+      image: "/images/implant/supported.png",
       description:
-        "Comprehensive restoration for patients with multiple missing or worn teeth, combining implants, crowns, and bridges for total function.",
+        "Comprehensive full-arch restoration combining implants, crowns and bridges for patients with multiple missing or worn-down teeth.",
       benefits: [
         "Complete bite restoration",
         "Improved chewing function",
         "Youthful facial support",
-        "Expert multidisciplinary care",
-      ],
-    },
-    {
-      title: "Adult Orthodontics",
-      image: "/images/ortho/braces.png",
-      description:
-        "Customized orthodontic solutions for adults who want to enhance their smile and oral health.",
-      benefits: [
-        "Ceramic & Lingual braces",
-        "Metal self-ligating braces",
-        "Smile redesign & alignment",
-        "Long-term stability planning",
+        "Multi-specialty expert care",
       ],
     },
   ];
@@ -67,11 +67,11 @@ export default function ServiceHighlights() {
             Our Services
           </span>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white mb-4">
-            Advanced <span className="text-gradient-logo">Orthodontics</span>
+            Advanced <span className="text-gradient-logo">Implant Dentistry</span>
           </h2>
           <div className="w-16 h-0.5 bg-gradient-to-r from-[var(--accent-pink)] to-[var(--brand-teal)] rounded-full mb-4" />
           <p className="text-gray-300 max-w-2xl mb-14">
-            From Invisalign and Junior Aligners to early jaw expansion — we specialize in creating beautiful smiles for all ages with a fully digital workflow.
+            From immediate-loading implants to full-mouth rehabilitation — every case is planned with in-house CBCT and a fully digital workflow, delivered painlessly with sedation dentistry.
           </p>
         </div>
 

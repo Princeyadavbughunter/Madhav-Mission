@@ -12,46 +12,46 @@ interface FAQItem {
 
 const faqs: FAQItem[] = [
   {
-    question: "How do Invisalign aligners work?",
-    answer:
-      "Invisalign uses a series of custom-made, clear plastic trays to gradually shift your teeth into the desired position.",
-    benefit: "Enjoy your favorite foods without restrictions.",
-  },
-  {
-    question: "How long will my orthodontic treatment take?",
-    answer:
-      "Treatment duration varies based on complexity, typically ranging from 12 to 24 months, with minor cases finished in just 6 months.",
-    benefit: "Experience a faster transformation with advanced 3D planning.",
-  },
-  {
-    question: "Are clear aligners as effective as traditional braces?",
-    answer:
-      "Yes, modern clear aligners are highly effective for most cases, providing precise tooth movement with maximum comfort.",
-    benefit: "Achieve professional results without the discomfort of metal.",
-  },
-  {
-    question: "Can I eat normally with clear aligners?",
-    answer:
-      "Since the aligners are removable, there are zero dietary restrictions. Simply remove them to eat, brush, and floss.",
-    benefit: "Maintain your lifestyle while your smile improves every day.",
-  },
-  {
     question: "What are dental implants and are they permanent?",
     answer:
-      "Dental implants are titanium posts that act as permanent roots for replacement teeth. They fuse with your jawbone, making them the most stable and lifelong solution for missing teeth.",
+      "Dental implants are titanium posts that act as permanent roots for replacement teeth. They fuse with your jawbone, making them the most stable, natural-looking and lifelong solution for missing teeth.",
     benefit: "Regain your natural smile and bite for a lifetime.",
+  },
+  {
+    question: "What is immediate loading — 'fixed teeth in 3 days'?",
+    answer:
+      "Immediate-loading implants let us place your implants and fit functional fixed teeth within a few days, instead of waiting several months. With CBCT-guided planning, suitable patients can walk in with missing teeth and walk out with a confident, fixed smile.",
+    benefit: "Get fixed teeth in as little as 3 days, not months.",
   },
   {
     question: "Is the dental implant procedure painful?",
     answer:
-      "Not at all. The procedure is performed under local anesthesia. Most of our patients find the process surprisingly comfortable and less painful than a simple tooth extraction.",
-    benefit: "Experience a completely painless restoration with our gentle techniques.",
+      "No. Treatment is carried out under local anaesthesia, and for anxious patients we offer sedation dentistry so the entire procedure is calm and completely painless. Most patients find it more comfortable than a simple extraction.",
+    benefit: "Painless, sedation-assisted treatment from start to finish.",
   },
   {
-    question: "How long does the dental implant process take?",
+    question: "Why does in-house CBCT matter for implants?",
     answer:
-      "The total process typically takes 3 to 6 months. This allows the implant to safely fuse with your bone (osseointegration) before the final, custom-made crown is attached.",
-    benefit: "Get a rock-solid foundation for a tooth that feels exactly like your own.",
+      "A CBCT scan gives a precise 3D view of your bone and nerves, so every implant is planned digitally before surgery. Having it in-house means faster, safer, more accurate placement — no referrals or delays.",
+    benefit: "Precision planning for predictable, long-lasting results.",
+  },
+  {
+    question: "Am I a candidate for dental implants?",
+    answer:
+      "Most adults with one or more missing teeth are candidates. Even patients told they have insufficient bone can often be treated thanks to advanced grafting and full-arch techniques. A quick CBCT assessment confirms the right plan for you.",
+    benefit: "Personalised, specialist-led treatment planning.",
+  },
+  {
+    question: "How long does the full implant process take?",
+    answer:
+      "Immediate-loading cases can deliver fixed teeth in a few days. Conventional implants typically take 3 to 6 months to allow the implant to fuse with the bone (osseointegration) before the final custom crown is fitted.",
+    benefit: "A rock-solid foundation for teeth that feel like your own.",
+  },
+  {
+    question: "What does an implant consultation include?",
+    answer:
+      "Your consultation covers a full oral examination, a CBCT-guided implant assessment and a transparent, personalised treatment plan — so you understand exactly what's involved before deciding.",
+    benefit: "Clear answers and a tailored plan, with no pressure.",
   }
 ];
 
@@ -147,7 +147,7 @@ export default function FAQSection() {
 
         <div className="mt-12 text-center">
           <p className="text-gray-400 text-xs">
-            Still have questions? <a href="tel:+919821528338" className="text-[var(--accent-pink)] font-bold underline hover:text-[var(--accent-pink-dark)] transition-colors">Contact our specialists</a>.
+            Still have questions? <a href="tel:+919059037661" className="text-[var(--accent-pink)] font-bold underline hover:text-[var(--accent-pink-dark)] transition-colors">Contact our specialists</a>.
           </p>
         </div>
       </div>

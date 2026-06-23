@@ -49,9 +49,9 @@ export default function StickyCTA({ isVisible, onBookAppointment, branch }: Stic
       <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6">
         <div className="text-center md:text-left">
           <h3 className="font-bold text-base md:text-xl text-gray-900 mb-0.5 md:mb-1 leading-tight">
-            Affordable Implants{branch ? ` in ${branch.name}` : ""}
+            Advanced Dental Implants{branch ? ` in ${branch.name}` : ""}
           </h3>
-          <p className="text-[var(--brand-teal)] font-bold text-xs md:text-base">{branch?.pricing.implant || "₹27,000 onwards*"}</p>
+          <p className="text-[var(--brand-teal)] font-bold text-xs md:text-base">Fixed teeth in 3 days · Painless &amp; CBCT-guided</p>
         </div>
         <div className="flex gap-2 md:gap-4 w-full md:w-auto">
           <button

@@ -6,12 +6,11 @@ interface HeroSectionProps {
 }
 
 export default function HeroSection({ onBookAppointment, branch }: HeroSectionProps) {
-  const heroTitle = branch ? branch.heroTitle : "Affordable Painless Dentistry";
+  const heroTitle = branch ? branch.heroTitle : "Advanced Dental Implants in Hyderabad";
   const titleParts = heroTitle.split(' ');
   const firstPart = titleParts.slice(0, 2).join(' ');
   const secondPart = titleParts.slice(2).join(' ');
 
-  const implantPrice = branch ? branch.pricing.implant : "₹27,000 onwards*";
   const primaryPhone = branch ? branch.contact.phones[0] : "";
   const timings = branch ? branch.contact.timings : "";
   const mapsLink = branch ? branch.contact.googleMapsLink : "";
@@ -40,7 +39,7 @@ export default function HeroSection({ onBookAppointment, branch }: HeroSectionPr
         {/* Location pill with pink accent */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full badge-pink text-[10px] md:text-xs font-black uppercase tracking-[0.2em] mb-5">
           <span className="w-1.5 h-1.5 rounded-full bg-white/90" />
-          Om Sai Dental & Implant Center · {branch?.name || "Vasant Kunj"}
+          Balaji&apos;s Best Dental · {branch?.name || "Hyderabad"}
         </div>
 
         {/* Hours + Directions info strip */}
@@ -72,12 +71,12 @@ export default function HeroSection({ onBookAppointment, branch }: HeroSectionPr
               <span className="text-xl sm:text-2xl">🦷</span>
             </div>
             <div className="text-left">
-              <p className="text-[9px] sm:text-[10px] text-[var(--accent-pink)] font-black uppercase tracking-[0.15em] sm:tracking-[0.2em] mb-0.5">High Quality Dental Implants</p>
+              <p className="text-[9px] sm:text-[10px] text-[var(--accent-pink)] font-black uppercase tracking-[0.15em] sm:tracking-[0.2em] mb-0.5">Immediate Loading Implants</p>
               <h3 className="text-gray-900 font-black text-base sm:text-lg md:text-2xl leading-none">
-                Affordable & <span className="text-gradient-logo">Painless</span>
+                Fixed Teeth in <span className="text-gradient-logo">3 Days</span>
               </h3>
               <p className="text-gray-500 font-medium text-[10px] sm:text-[11px] md:text-sm mt-1">
-                From <span className="text-gray-900 font-bold">{implantPrice}</span>
+                Painless, sedation-assisted &amp; CBCT-guided
               </p>
             </div>
           </div>

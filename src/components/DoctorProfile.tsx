@@ -31,17 +31,20 @@ export default function DoctorProfile({ onBookAppointment, branch }: DoctorProfi
         <div className="space-y-24">
           {doctors.map((doctor, index) => (
             <div key={index} className="max-w-6xl mx-auto hover-lift">
-              <div className={`flex flex-col md:flex-row gap-8 lg:gap-16 items-center md:items-start`}>
+              <div className="flex flex-col md:flex-row gap-8 lg:gap-16 items-center md:items-start">
                 <div className="w-full md:w-1/2 lg:w-2/5 flex justify-center">
-                  <div className="relative w-full max-w-sm aspect-[4/5] rounded-[28px] overflow-hidden shadow-2xl border-8 border-white ring-1 ring-gray-100 shimmer-effect card-3d-tilt">
+                  <div className="relative w-full max-w-sm aspect-[3/4] rounded-[28px] overflow-hidden shadow-2xl border-8 border-white ring-1 ring-gray-100 shimmer-effect card-3d-tilt">
                     <Image
                       src={doctor.image}
                       alt={doctor.name}
                       fill
-                      className="object-cover object-top transition-transform duration-700 hover:scale-110"
+                      className="object-cover object-center transition-transform duration-700 hover:scale-110"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 40vw"
                       priority
                     />
+                    <span className="absolute bottom-3 left-3 right-3 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-xl text-center text-[11px] font-black uppercase tracking-wider text-[var(--brand-teal-deep)] shadow-md">
+                      Dr. Balaji at work
+                    </span>
                   </div>
                 </div>
                 <div className="w-full md:w-1/2 lg:w-3/5 text-center md:text-left mt-4 md:mt-0">
@@ -53,9 +56,9 @@ export default function DoctorProfile({ onBookAppointment, branch }: DoctorProfi
                   </p>
                   <div className="text-gray-600 text-sm md:text-base leading-relaxed space-y-4">
                     <p>{doctor.description}</p>
-                    <ul className="space-y-2">
+                    <ul className="grid sm:grid-cols-2 gap-2 text-left">
                       {doctor.highlights.map((highlight, hIndex) => (
-                        <li key={hIndex} className="flex items-start gap-2 justify-center md:justify-start">
+                        <li key={hIndex} className="flex items-start gap-2">
                           <span className="mt-1 shrink-0 inline-flex items-center justify-center w-5 h-5 rounded-full bg-gradient-to-br from-[var(--accent-pink)] to-[var(--brand-teal)] text-white text-[11px] font-bold">✓</span>
                           <span>{highlight}</span>
                         </li>

@@ -2,23 +2,23 @@ import type { Metadata } from "next";
 import { branches } from "@/config/branch-configs";
 import BranchPageClient from "@/components/BranchPageClient";
 
-const branch = branches.vasantkunj;
+const branch = branches.hyderabad;
 
 export const metadata: Metadata = {
-  title: `${branch.heroTitle} | Om Sai Dental & Implant Center`,
-  description: `${branch.doctors.map((d) => d.name).join(" & ")} at Om Sai Dental & Implant Center, ${branch.name}. Painless implants, crowns, root canals & smile design. ${branch.contact.timings}.`,
+  title: `${branch.heroTitle} | Balaji's Best Dental – Infinity Implant Studio`,
+  description: `${branch.doctors.map((d) => d.name).join(" & ")} at Balaji's Best Dental – Infinity Implant Studio, ${branch.name}. Immediate loading implants, full-mouth rehab, painless sedation dentistry & CBCT-guided care. ${branch.contact.timings}.`,
   alternates: { canonical: "/" },
   openGraph: {
-    title: `${branch.heroTitle} | Om Sai Dental & Implant Center`,
-    description: `Specialist-led, painless dentistry by ${branch.doctors[0].name} in ${branch.name}.`,
+    title: `${branch.heroTitle} | Balaji's Best Dental – Infinity Implant Studio`,
+    description: `Specialist-led, technology-driven implant dentistry by ${branch.doctors[0].name} in ${branch.name}.`,
     url: "/",
-    siteName: "Om Sai Dental & Implant Center",
+    siteName: "Balaji's Best Dental – Infinity Implant Studio",
     images: [
       {
-        url: "/images/logoom.jpeg",
+        url: "/images/logo-balaji.jpeg",
         width: 1200,
         height: 630,
-        alt: `Om Sai Dental & Implant Center – ${branch.name}`,
+        alt: `Balaji's Best Dental – Infinity Implant Studio – ${branch.name}`,
       },
     ],
     locale: "en_IN",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${branch.heroTitle} | Om Sai Dental & Implant Center`,
-    description: `Specialist-led, painless dentistry by ${branch.doctors[0].name} in ${branch.name}.`,
-    images: ["/images/logoom.jpeg"],
+    title: `${branch.heroTitle} | Balaji's Best Dental – Infinity Implant Studio`,
+    description: `Specialist-led, technology-driven implant dentistry by ${branch.doctors[0].name} in ${branch.name}.`,
+    images: ["/images/logo-balaji.jpeg"],
   },
 };
 
@@ -36,28 +36,29 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Dentist",
-    name: "Om Sai Dental and Implant Center",
-    image: "/images/logoom.jpeg",
-    url: "https://omsaidental.vercel.app/",
+    name: "Balaji's Best Dental – Infinity Implant Studio",
+    image: "/images/logo-balaji.jpeg",
+    url: "https://balajisbestdental.vercel.app/",
     telephone: branch.contact.phones[0],
     email: branch.contact.email,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "143/9, Gaushala Road, Kishangarh",
-      addressLocality: "Vasant Kunj, New Delhi",
-      addressRegion: "DL",
-      postalCode: "110070",
+      streetAddress: "GLR Enclave, Opp. NCL Godavari Apartments, Beside TNR School, Jeedimetla Pipeline Road",
+      addressLocality: "Hyderabad",
+      addressRegion: "TG",
+      postalCode: "500067",
       addressCountry: "IN",
     },
-    priceRange: "₹₹",
+    priceRange: "₹₹₹",
     openingHours: branch.contact.timings,
     sameAs: [branch.contact.googleMapsLink],
     medicalSpecialty: [
       "Dentistry",
-      "Prosthodontics",
       "DentalImplants",
+      "Prosthodontics",
       "Endodontics",
       "Orthodontics",
+      "PediatricDentistry",
     ],
   };
 

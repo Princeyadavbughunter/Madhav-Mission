@@ -21,7 +21,7 @@ export default function BeforeAfterGallery({ onBookAppointment }: BeforeAfterGal
       <div className="max-w-6xl mx-auto">
         {/* Heading */}
         <div className="text-center mb-8">
-          <div className="text-[#3fb6e2] text-sm md:text-base font-medium mb-2">
+          <div className="text-[#22468c] text-sm md:text-base font-medium mb-2">
             Permanent Teeth Replacement
           </div>
           <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -40,7 +40,7 @@ export default function BeforeAfterGallery({ onBookAppointment }: BeforeAfterGal
                   alt={item.title}
                   loading="lazy"
                 />
-                <div className="absolute top-4 left-4 bg-[#3fb6e2] text-white text-xs px-3 py-1 rounded-full backdrop-blur-sm opacity-90 font-bold z-10">
+                <div className="absolute top-4 left-4 bg-[#22468c] text-white text-xs px-3 py-1 rounded-full backdrop-blur-sm opacity-90 font-bold z-10">
                   Dental Implants
                 </div>
               </div>
@@ -50,25 +50,25 @@ export default function BeforeAfterGallery({ onBookAppointment }: BeforeAfterGal
         </div>
 
         {/* CTA Box */}
-        <div className="text-center bg-white p-6 md:p-8 rounded-xl shadow-lg mt-8 border border-[#3fb6e2]/10">
+        <div className="text-center bg-white p-6 md:p-8 rounded-xl shadow-lg mt-8 border border-[#22468c]/10">
           <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-4">
-            Ready for Your <span className="text-[#3fb6e2]">Smile Transformation?</span>
+            Ready for Your <span className="text-[#22468c]">Smile Transformation?</span>
           </h3>
           <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
-            Join hundreds of satisfied patients who have transformed their smiles with Dr. Aanchal Gupta&apos;s specialist expertise. Book your consultation today and take the first step towards your dream smile.
+            Join hundreds of satisfied patients who have transformed their smiles with Dr. Balaji Gupta&apos;s specialist expertise. Book your consultation today and take the first step towards your dream smile.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button
               onClick={onBookAppointment}
-              className="bg-[#3fb6e2] text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-[#2a8ab8] transition-colors"
+              className="bg-[#22468c] text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-[#1b3a72] transition-colors"
             >
               Book Consultation
             </button>
             <a
-              href="tel:+917009765037"
-              className="bg-[#2d3e40] text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-[#1a2526] transition-colors text-center"
+              href="tel:+919059037661"
+              className="bg-[#13294d] text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-[#0a1832] transition-colors text-center"
             >
-              Call Now: +91 70097 65037
+              Call Now: +91 90590 37661
             </a>
           </div>
           <p className="text-sm text-gray-500 mt-4">

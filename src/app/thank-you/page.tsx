@@ -4,7 +4,7 @@ import ThankYouPage from '@/components/ThankYouPage';
 
 export const metadata: Metadata = {
   title: 'Thank You',
-  description: 'Your appointment request has been received at Om Sai Dental & Implant Center. Our team will contact you shortly.',
+  description: "Your appointment request has been received at Balaji's Best Dental – Infinity Implant Studio. Our team will contact you shortly.",
   robots: { index: false, follow: false },
 };
 

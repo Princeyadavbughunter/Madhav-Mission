@@ -20,7 +20,7 @@ export default function GoogleReviews({ branch }: GoogleReviewsProps) {
           <span className="w-1.5 h-1.5 rounded-full bg-white/90" />
           Testimonials
         </span>
-        <div className="flex flex-wrap items-center gap-4 mb-8">
+        <div className="flex flex-wrap items-center gap-4 mb-3">
           <Image
             src="/images/google.png"
             alt="Google"
@@ -32,33 +32,46 @@ export default function GoogleReviews({ branch }: GoogleReviewsProps) {
             Patient <span className="text-gradient-logo">Experiences</span>
           </h2>
         </div>
-        <div className="w-16 h-0.5 bg-gradient-to-r from-[var(--accent-pink)] to-[var(--brand-teal)] rounded-full mb-12" />
+        <div className="flex items-center gap-2 mb-12">
+          <span className="text-[#f5b400] text-lg tracking-tight">★★★★★</span>
+          <span className="text-sm font-semibold text-gray-600">5.0 rating from verified Google reviews</span>
+        </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-start">
           {reviews.map((review, index) => (
-            <div key={index} className={`relative bg-white/90 backdrop-blur-sm p-8 rounded-2xl depth-stack card-3d-tilt border border-white/80 flex flex-col h-full overflow-hidden fade-up stagger-${(index % 4) + 1}`}>
+            <div key={index} className={`relative bg-white/95 backdrop-blur-sm p-7 md:p-8 rounded-[24px] depth-stack card-3d-tilt border border-white/80 flex flex-col overflow-hidden fade-up stagger-${(index % 3) + 1}`}>
               <div aria-hidden className="absolute -top-6 -right-6 w-24 h-24 rounded-full blur-2xl opacity-30 pointer-events-none"
-                   style={{ background: index % 2 === 0 ? 'radial-gradient(circle, var(--accent-pink) 0%, transparent 70%)' : 'radial-gradient(circle, var(--brand-teal) 0%, transparent 70%)' }} />
+                   style={{ background: index % 2 === 0 ? 'radial-gradient(circle, var(--brand-teal) 0%, transparent 70%)' : 'radial-gradient(circle, var(--accent-pink) 0%, transparent 70%)' }} />
 
-              <div className="relative flex items-start gap-4 mb-6">
-                <div className={`w-12 h-12 text-white rounded-full flex items-center justify-center font-bold text-lg ${
+              {/* Top row: stars + quote mark */}
+              <div className="relative flex items-start justify-between mb-5">
+                <span className="text-[#f5b400] text-base tracking-tight">★★★★★</span>
+                <span className="shrink-0 w-9 h-9 rounded-full bg-[var(--brand-teal)]/10 text-[var(--brand-teal)] flex items-center justify-center text-xl font-serif leading-none">&rdquo;</span>
+              </div>
+
+              {/* Title */}
+              <h3 className="relative font-bold text-lg text-gray-900 mb-3 leading-snug">{review.title}</h3>
+
+              {/* Body */}
+              <p className="relative text-gray-600 leading-relaxed font-light text-[15px] mb-6">{review.review}</p>
+
+              {/* Footer: avatar + name + Google meta */}
+              <div className="relative mt-auto pt-5 border-t border-gray-100 flex items-center gap-3">
+                <div className={`w-11 h-11 shrink-0 text-white rounded-full flex items-center justify-center font-bold text-base ${
                   index % 2 === 0
-                    ? 'bg-gradient-to-br from-[var(--accent-pink)] to-[var(--accent-pink-dark)]'
-                    : 'bg-gradient-to-br from-[var(--brand-teal)] to-[var(--brand-teal-deep)]'
+                    ? 'bg-gradient-to-br from-[var(--brand-teal)] to-[var(--brand-teal-deep)]'
+                    : 'bg-gradient-to-br from-[var(--accent-pink)] to-[var(--accent-pink-dark)]'
                 } shadow-md`}>
                   {review.initials}
                 </div>
-                <div>
-                  <h3 className="font-bold text-lg text-gray-900 leading-tight">{review.name}</h3>
-                  <p className="text-sm text-gray-500 mt-1">{review.date}</p>
+                <div className="min-w-0">
+                  <h4 className="font-bold text-[15px] text-gray-900 leading-tight truncate">{review.name}</h4>
+                  <p className="text-xs text-gray-500 mt-0.5 flex items-center gap-1.5">
+                    <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-white shadow-sm border border-gray-100 text-[9px] font-black text-[#4285F4]">G</span>
+                    <span className="truncate">{review.meta}</span>
+                  </p>
                 </div>
               </div>
-              <div className="relative flex mb-4 text-sm" style={{ color: '#f5b400' }}>
-                {[...Array(5)].map((_, i) => (
-                  <span key={i}>★</span>
-                ))}
-              </div>
-              <p className="relative text-gray-600 leading-relaxed font-light flex-grow text-sm">&ldquo;{review.review}&rdquo;</p>
             </div>
           ))}
         </div>
