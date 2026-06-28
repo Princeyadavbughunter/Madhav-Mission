@@ -37,7 +37,7 @@ export const branches: Record<string, BranchConfig> = {
       {
         name: "Dr. Balaji Gupta",
         title: "Implantologist — Multi-Specialty Advanced Implant Dentistry",
-        image: "/images/dr-balaji.jpeg",
+        image: "/images/finaldr.jpeg",
         description: "Dr. Balaji Gupta is a specialist Implantologist with over 16 years of clinical experience in advanced implant dentistry. He leads Balaji's Best Dental – Infinity Implant Studio in Jeedimetla, Hyderabad, as a technology-driven, specialist-led centre offering immediate-loading implants, full-mouth rehabilitation and painless, sedation-assisted treatment — supported by in-house CBCT and a fully digital workflow.",
         highlights: [
           "16+ years in advanced implant dentistry",

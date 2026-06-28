@@ -38,7 +38,7 @@ export default function DoctorProfile({ onBookAppointment, branch }: DoctorProfi
                       src={doctor.image}
                       alt={doctor.name}
                       fill
-                      className="object-cover object-center transition-transform duration-700 hover:scale-110"
+                      className="object-cover object-top transition-transform duration-700 hover:scale-110"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 40vw"
                       priority
                     />

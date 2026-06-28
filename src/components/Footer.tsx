@@ -115,7 +115,7 @@ export default function Footer({ branch }: FooterProps) {
                   <Instagram size={18} className="group-hover:scale-110 transition-transform" />
                 </a>
                 <a
-                  href="https://www.facebook.com/balajisbestdental"
+                  href="https://www.facebook.com/share/1KdSchkEft/"
                   target="_blank"
                   rel="noopener noreferrer" 
                   className="bg-white/5 hover:bg-[#1877F2] p-2.5 rounded-xl transition-all text-white border border-white/10 hover:border-transparent group"
