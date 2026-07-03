@@ -55,7 +55,7 @@ export default function BeforeAfterGallery({ onBookAppointment }: BeforeAfterGal
             Ready for Your <span className="text-[#22468c]">Smile Transformation?</span>
           </h3>
           <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
-            Join hundreds of satisfied patients who have transformed their smiles with Dr. Balaji Gupta&apos;s specialist expertise. Book your consultation today and take the first step towards your dream smile.
+            Join hundreds of satisfied patients who have transformed their smiles with Dr. Ashutosh Deshpande&apos;s 27 years of specialist expertise. Book your consultation today and take the first step towards your dream smile.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button
@@ -65,10 +65,10 @@ export default function BeforeAfterGallery({ onBookAppointment }: BeforeAfterGal
               Book Consultation
             </button>
             <a
-              href="tel:+919059037661"
+              href="tel:9922018080"
               className="bg-[#13294d] text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-[#0a1832] transition-colors text-center"
             >
-              Call Now: +91 90590 37661
+              Call Now: 9922018080
             </a>
           </div>
           <p className="text-sm text-gray-500 mt-4">

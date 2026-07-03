@@ -8,11 +8,11 @@ interface WhatsAppButtonProps {
 }
 
 export default function WhatsAppButton({ branch }: WhatsAppButtonProps) {
-  const primaryPhone = branch ? branch.contact.phones[0] : "+919059037661";
-  const branchName = branch ? branch.name : "Hyderabad";
+  const primaryPhone = branch ? branch.contact.phones[0] : "9922018080";
+  const branchName = branch ? branch.name : "Kolhapur";
 
   const phoneNumber = primaryPhone.replace(/\+/g, '').replace(/\s/g, '').replace(/-/g, '');
-  const message = `Hello! I would like to book an implant consultation at Balaji's Best Dental – Infinity Implant Studio (${branchName}).`;
+  const message = `Hello! I would like to book an implant consultation at Dr. Ashutosh Deshpande's Madhav Mission (${branchName}).`;
 
   const handleClick = () => {
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;

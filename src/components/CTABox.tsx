@@ -26,7 +26,7 @@ export default function CTABox({ onBookAppointment, branch }: CTABoxProps) {
           </span>
           <h2 className="text-2xl md:text-4xl font-bold text-white mb-4 tracking-tight">
             Schedule Your Implant Consultation at{" "}
-            <span className="text-gradient-logo">Balaji&apos;s Best Dental</span>
+            <span className="text-gradient-logo">Madhav Mission</span>
           </h2>
           <p className="text-white/80 text-base md:text-lg mb-8 max-w-xl mx-auto">
             Comprehensive evaluation with a CBCT-guided implant assessment included. We&apos;re here to answer your questions and find a time that works for you.

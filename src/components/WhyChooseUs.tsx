@@ -40,10 +40,10 @@ export default function WhyChooseUs({ branch }: WhyChooseUsProps) {
         <div className="text-center md:text-left mb-12 fade-up">
           <span className="inline-flex items-center gap-2 badge-pink px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-[0.2em] mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-white/90" />
-            Why Balaji&apos;s Best
+            Why Madhav Mission
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight mb-4">
-            Why Choose <span className="text-gradient-logo">Balaji&apos;s Best Dental – Infinity Implant Studio</span>
+            Why Choose <span className="text-gradient-logo">Dr. Ashutosh Deshpande&apos;s Madhav Mission</span>
           </h2>
           <div className="w-16 h-0.5 bg-gradient-to-r from-[var(--accent-pink)] to-[var(--brand-teal)] rounded-full mx-auto md:mx-0" />
         </div>

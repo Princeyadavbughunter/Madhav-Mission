@@ -52,7 +52,7 @@ export default function OneRoofCare() {
               All Treatments Under <span className="text-gradient-logo">One Roof</span>
             </h2>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-              No more searching for different specialists across Hyderabad. From routine checkups to complex digital implants, full-mouth rehabilitation and pediatric care, our implantologist, endodontist, orthodontist and maxillofacial specialists work together within one advanced facility.
+              No more searching for different specialists across Kolhapur. From routine checkups to complex digital implants, full-mouth rehabilitation and pediatric care, our implantologist, endodontist, orthodontist and maxillofacial specialists work together within one advanced facility.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-6 mb-10">

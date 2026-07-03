@@ -26,19 +26,19 @@ export default function Footer({ branch }: FooterProps) {
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-3 mb-4">
             <Image
-              src="/images/logo-balaji.jpeg"
-              alt="Balaji's Best Dental – Infinity Implant Studio"
+              src="/madhav_mission_logo.jpeg"
+              alt="Dr. Ashutosh Deshpande's Madhav Mission"
               width={64}
               height={64}
               className="h-14 w-14 rounded-lg object-cover"
             />
             <div className="text-left leading-tight">
-              <div className="text-lg font-bold text-white">Balaji&apos;s Best Dental</div>
-              <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--brand-teal)]">Infinity Implant Studio</div>
+              <div className="text-lg font-bold text-white">Madhav Mission</div>
+              <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--brand-teal)]">Dr. Ashutosh Deshpande</div>
             </div>
           </div>
           <p className="text-gray-400 max-w-2xl mx-auto font-light leading-relaxed text-xs md:text-sm">
-            Technology-driven, specialist-led implant dentistry in Jeedimetla, Hyderabad. Immediate loading implants, full-mouth rehabilitation, painless sedation dentistry and in-house CBCT — all under one roof, by Dr. Balaji Gupta.
+            27 years of trusted implant dentistry in Kolhapur. Dental implants from ₹15,000, No-Cost EMI, Certified Invisalign Partner — Kolhapur&apos;s largest state-of-the-art dental setup, led by Dr. Ashutosh Deshpande.
           </p>
         </div>
 
@@ -50,7 +50,7 @@ export default function Footer({ branch }: FooterProps) {
             </h3>
             <div className="space-y-2 mt-4">
               <a href={`tel:${primaryPhone.replace(/\s/g, '')}`} className="block text-[var(--brand-teal)] font-black text-xl hover:scale-105 transition-all inline-block tracking-tight">{primaryPhone}</a>
-              <p className="text-gray-300 font-semibold text-xs">Balaji&apos;s Best Dental – Infinity Implant Studio {branch ? `· ${branch.name}` : ''}</p>
+              <p className="text-gray-300 font-semibold text-xs">Dr. Ashutosh Deshpande&apos;s Madhav Mission {branch ? `· ${branch.name}` : ''}</p>
               <a href={`mailto:${email}`} className="text-xs text-gray-400 hover:text-[var(--accent-pink)] transition-colors block italic">{email}</a>
             </div>
           </div>
@@ -67,7 +67,7 @@ export default function Footer({ branch }: FooterProps) {
               <div className="text-gray-300 space-y-1 text-xs">
                 <p className="font-bold text-white">{timings}</p>
                 <p className="text-gray-400">
-                  Open all 7 days
+                  Sunday: Closed
                 </p>
               </div>
             </div>
@@ -106,7 +106,7 @@ export default function Footer({ branch }: FooterProps) {
             <div className="flex flex-col gap-4 mt-4">
               <div className="flex items-center justify-center md:justify-start gap-3">
                 <a
-                  href="https://www.instagram.com/balajisbestdental2013/"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white/5 hover:bg-gradient-to-br from-pink-500 to-purple-600 p-2.5 rounded-xl transition-all text-white border border-white/10 hover:border-transparent group"
@@ -115,7 +115,7 @@ export default function Footer({ branch }: FooterProps) {
                   <Instagram size={18} className="group-hover:scale-110 transition-transform" />
                 </a>
                 <a
-                  href="https://www.facebook.com/share/1KdSchkEft/"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer" 
                   className="bg-white/5 hover:bg-[#1877F2] p-2.5 rounded-xl transition-all text-white border border-white/10 hover:border-transparent group"
@@ -218,7 +218,7 @@ export default function Footer({ branch }: FooterProps) {
                 allowFullScreen={true}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title={`Balaji's Best Dental - ${branch?.name}`}
+                title={`Dr. Ashutosh Deshpande's Madhav Mission - ${branch?.name}`}
                 className="grayscale group-hover:grayscale-0 transition-all duration-1000 z-10"
               ></iframe>
             ) : (
@@ -234,7 +234,7 @@ export default function Footer({ branch }: FooterProps) {
 
         <div className="border-t border-white/5 mt-12 pt-6 text-center text-gray-500 text-[10px] sm:text-xs">
           <p className="flex items-center justify-center gap-1">
-            &copy; {new Date().getFullYear()} Balaji&apos;s Best Dental – Infinity Implant Studio. Made with <span className="text-[var(--accent-pink)]">🤍</span> for beautiful smiles.
+            &copy; {new Date().getFullYear()} Dr. Ashutosh Deshpande&apos;s Madhav Mission. Made with <span className="text-[var(--accent-pink)]">🤍</span> for beautiful smiles.
           </p>
         </div>
       </div>

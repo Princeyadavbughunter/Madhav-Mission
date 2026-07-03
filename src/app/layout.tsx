@@ -15,37 +15,37 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: {
-    default: "Balaji's Best Dental – Infinity Implant Studio | Advanced Dental Implants in Hyderabad",
-    template: "%s | Balaji's Best Dental – Infinity Implant Studio",
+    default: "Dr. Ashutosh Deshpande's Madhav Mission | Implant & Invisalign Specialist in Kolhapur",
+    template: "%s | Dr. Ashutosh Deshpande's Madhav Mission",
   },
   description:
-    "Balaji's Best Dental – Infinity Implant Studio: technology-driven, specialist-led implant dentistry in Jeedimetla, Hyderabad. Immediate loading implants (fixed teeth in 3 days), full-mouth rehab, painless sedation dentistry and in-house CBCT — all under one roof.",
+    "Dr. Ashutosh Deshpande's Madhav Mission — 27 years of trusted implant dentistry in Kolhapur. Dental implants from ₹15,000, No-Cost EMI, Certified Invisalign Partner, and Kolhapur's largest state-of-the-art dental setup. Visit us at Khasbag, Kolhapur.",
   keywords:
-    "dental implants Hyderabad, immediate loading implants Hyderabad, implant clinic Jeedimetla, fixed teeth in 3 days, painless dental implants, sedation dentistry Hyderabad, full mouth rehabilitation, Balaji's Best Dental, Dr. Balaji Gupta",
-  authors: [{ name: "Balaji's Best Dental – Infinity Implant Studio" }],
-  creator: "Balaji's Best Dental – Infinity Implant Studio",
-  publisher: "Balaji's Best Dental – Infinity Implant Studio",
+    "dental implants Kolhapur, implant specialist Kolhapur, Invisalign Kolhapur, Dr. Ashutosh Deshpande, Madhav Mission dental, affordable implants Kolhapur, teeth implant Khasbag, best dentist Kolhapur, smile transformation Kolhapur, no cost EMI dental",
+  authors: [{ name: "Dr. Ashutosh Deshpande's Madhav Mission" }],
+  creator: "Dr. Ashutosh Deshpande's Madhav Mission",
+  publisher: "Dr. Ashutosh Deshpande's Madhav Mission",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://balajisbestdental.vercel.app'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: "Balaji's Best Dental – Infinity Implant Studio | Advanced Dental Implants in Hyderabad",
+    title: "Dr. Ashutosh Deshpande's Madhav Mission | Implant & Invisalign Specialist in Kolhapur",
     description:
-      "Technology-driven, specialist-led implant dentistry in Jeedimetla, Hyderabad. Immediate loading implants, full-mouth rehab, painless sedation dentistry and in-house CBCT — all under one roof.",
-    url: 'https://balajisbestdental.vercel.app/',
-    siteName: "Balaji's Best Dental – Infinity Implant Studio",
+      "27 years of trusted implant dentistry in Kolhapur. Dental implants from ₹15,000, No-Cost EMI, Certified Invisalign Partner. Kolhapur's largest state-of-the-art dental setup.",
+    url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
+    siteName: "Dr. Ashutosh Deshpande's Madhav Mission",
     images: [
       {
-        url: '/images/logo-balaji.jpeg',
+        url: '/images/logo.jpeg',
         width: 1200,
         height: 630,
-        alt: "Balaji's Best Dental – Infinity Implant Studio",
+        alt: "Dr. Ashutosh Deshpande's Madhav Mission – Kolhapur",
       },
     ],
     locale: 'en_IN',
@@ -53,10 +53,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Balaji's Best Dental – Infinity Implant Studio | Advanced Dental Implants in Hyderabad",
+    title: "Dr. Ashutosh Deshpande's Madhav Mission | Implant & Invisalign Specialist in Kolhapur",
     description:
-      "Immediate loading implants, full-mouth rehab, painless sedation dentistry and in-house CBCT in Jeedimetla, Hyderabad.",
-    images: ['/images/logo-balaji.jpeg'],
+      "27 years of trusted implant dentistry. Dental implants from ₹15,000, No-Cost EMI, Invisalign. Kolhapur's best dental setup.",
+    images: ['/images/logo.jpeg'],
   },
   robots: {
     index: true,

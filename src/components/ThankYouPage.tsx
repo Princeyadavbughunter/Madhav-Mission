@@ -10,9 +10,9 @@ export default function ThankYouPage() {
   const branch = branches[slug];
 
   const doctor = branch?.doctors?.[0];
-  const primaryPhone = branch?.contact.phones[0] || '+91 90590 37661';
+  const primaryPhone = branch?.contact.phones[0] || '9922018080';
   const phoneTel = primaryPhone.replace(/\s/g, '');
-  const branchName = branch?.name || "Balaji's Best Dental – Infinity Implant Studio";
+  const branchName = branch?.name || "Dr. Ashutosh Deshpande's Madhav Mission";
 
   return (
     <div className="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
@@ -36,7 +36,7 @@ export default function ThankYouPage() {
                 {doctor.title}
               </p>
               <p className="text-gray-600 max-w-lg mx-auto">
-                Our team at <strong>Balaji&apos;s Best Dental – Infinity Implant Studio</strong> will review your request and call you on the number you provided to confirm the details. Meanwhile, feel free to explore more about our services.
+                Our team at <strong>Dr. Ashutosh Deshpande&apos;s Madhav Mission</strong> will review your request and call you on the number you provided to confirm the details. Meanwhile, feel free to explore more about our services.
               </p>
             </div>
           )}

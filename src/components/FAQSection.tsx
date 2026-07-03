@@ -147,7 +147,7 @@ export default function FAQSection() {
 
         <div className="mt-12 text-center">
           <p className="text-gray-400 text-xs">
-            Still have questions? <a href="tel:+919059037661" className="text-[var(--accent-pink)] font-bold underline hover:text-[var(--accent-pink-dark)] transition-colors">Contact our specialists</a>.
+            Still have questions? <a href="tel:9922018080" className="text-[var(--accent-pink)] font-bold underline hover:text-[var(--accent-pink-dark)] transition-colors">Contact our specialists</a>.
           </p>
         </div>
       </div>

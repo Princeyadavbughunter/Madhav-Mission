@@ -4,19 +4,19 @@
 
 @layer base {
   :root {
-    /* === Brand palette (navy blue — from logo square) === */
-    --brand-teal: #22468c;
-    --brand-teal-dark: #1b3a72;
-    --brand-teal-deep: #142c57;
-    --brand-teal-ink: #0e2143;
-    --brand-dark: #13294d;
-    --brand-darker: #0a1832;
+    /* === Brand palette (navy blue — from logo) === */
+    --brand-teal: #2e3e74;
+    --brand-teal-dark: #24315d;
+    --brand-teal-deep: #1a2447;
+    --brand-teal-ink: #101730;
+    --brand-dark: #1f2951;
+    --brand-darker: #141b39;
 
-    /* === Red accent (from logo tilak) === */
-    --accent-pink: #cf2e2e;
-    --accent-pink-dark: #a31f1f;
-    --accent-pink-soft: #fdeaea;
-    --accent-pink-glow: rgba(207, 46, 46, 0.22);
+    /* === Peacock Teal accent === */
+    --accent-pink: #0d9488;
+    --accent-pink-dark: #0f766e;
+    --accent-pink-soft: #f0fdfa;
+    --accent-pink-glow: rgba(13, 148, 136, 0.22);
 
     /* === Functional === */
     --accent-whatsapp: #25D366;
@@ -60,9 +60,9 @@
     /* Softer black */
     background-color: var(--bg-page);
     background-image:
-      radial-gradient(at 12% 8%, rgba(34, 70, 140, 0.12) 0px, transparent 55%),
-      radial-gradient(at 88% 6%, rgba(207, 46, 46, 0.06) 0px, transparent 50%),
-      radial-gradient(at 50% 100%, rgba(34, 70, 140, 0.08) 0px, transparent 60%);
+      radial-gradient(at 12% 8%, rgba(46, 62, 116, 0.12) 0px, transparent 55%),
+      radial-gradient(at 88% 6%, rgba(13, 148, 136, 0.06) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(46, 62, 116, 0.08) 0px, transparent 60%);
     /* NOTE: background-attachment: fixed causes severe scroll jank on mobile
        (repaints the full bg every frame). Use it only on larger screens. */
   }

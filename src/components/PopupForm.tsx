@@ -16,8 +16,8 @@ const BOOKING_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw8YTAG71Llo
 export default function PopupForm({ isOpen, onClose, branch }: PopupFormProps) {
   const router = useRouter();
   const [isSubmitting, setIsSubmitting] = useState(false);
-  // Single-branch deployment: always use the default Balaji's Best Dental branch if none supplied.
-  const activeBranch: BranchConfig | undefined = branch || branches.hyderabad;
+  // Single-branch deployment: always use the default Madhav Mission branch if none supplied.
+  const activeBranch: BranchConfig | undefined = branch || branches.kolhapur;
   const primaryPhone = activeBranch ? activeBranch.contact.phones[0] : "";
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -113,7 +113,7 @@ export default function PopupForm({ isOpen, onClose, branch }: PopupFormProps) {
         {activeBranch && (
           <div className="mb-4 rounded-lg border-2 border-[var(--brand-teal-deep)] bg-[var(--brand-teal)]/10 p-3">
             <p className="text-[10px] uppercase tracking-[0.15em] text-gray-500 font-bold">📍 Clinic</p>
-            <p className="text-sm font-bold text-gray-900">Balaji&apos;s Best Dental – Infinity Implant Studio — {activeBranch.name}</p>
+            <p className="text-sm font-bold text-gray-900">Dr. Ashutosh Deshpande&apos;s Madhav Mission — {activeBranch.name}</p>
             <p className="text-[11px] text-gray-600 mt-0.5">{activeBranch.contact.address}</p>
           </div>
         )}

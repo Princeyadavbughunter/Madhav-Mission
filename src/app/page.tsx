@@ -2,23 +2,23 @@ import type { Metadata } from "next";
 import { branches } from "@/config/branch-configs";
 import BranchPageClient from "@/components/BranchPageClient";
 
-const branch = branches.hyderabad;
+const branch = branches.kolhapur;
 
 export const metadata: Metadata = {
-  title: `${branch.heroTitle} | Balaji's Best Dental – Infinity Implant Studio`,
-  description: `${branch.doctors.map((d) => d.name).join(" & ")} at Balaji's Best Dental – Infinity Implant Studio, ${branch.name}. Immediate loading implants, full-mouth rehab, painless sedation dentistry & CBCT-guided care. ${branch.contact.timings}.`,
+  title: `${branch.heroTitle} | Dr. Ashutosh Deshpande's Madhav Mission`,
+  description: `${branch.doctors.map((d) => d.name).join(" & ")} at Dr. Ashutosh Deshpande's Madhav Mission, ${branch.name}. 27 years of trusted implant dentistry, Invisalign Partner, dental implants from ₹15,000 with No-Cost EMI. ${branch.contact.timings}.`,
   alternates: { canonical: "/" },
   openGraph: {
-    title: `${branch.heroTitle} | Balaji's Best Dental – Infinity Implant Studio`,
-    description: `Specialist-led, technology-driven implant dentistry by ${branch.doctors[0].name} in ${branch.name}.`,
+    title: `${branch.heroTitle} | Dr. Ashutosh Deshpande's Madhav Mission`,
+    description: `27 years of trusted implant expertise by ${branch.doctors[0].name} in ${branch.name}. Implants from ₹15,000, No-Cost EMI, Invisalign Partner.`,
     url: "/",
-    siteName: "Balaji's Best Dental – Infinity Implant Studio",
+    siteName: "Dr. Ashutosh Deshpande's Madhav Mission",
     images: [
       {
-        url: "/images/logo-balaji.jpeg",
+        url: "/images/logo.jpeg",
         width: 1200,
         height: 630,
-        alt: `Balaji's Best Dental – Infinity Implant Studio – ${branch.name}`,
+        alt: `Dr. Ashutosh Deshpande's Madhav Mission – ${branch.name}`,
       },
     ],
     locale: "en_IN",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${branch.heroTitle} | Balaji's Best Dental – Infinity Implant Studio`,
-    description: `Specialist-led, technology-driven implant dentistry by ${branch.doctors[0].name} in ${branch.name}.`,
-    images: ["/images/logo-balaji.jpeg"],
+    title: `${branch.heroTitle} | Dr. Ashutosh Deshpande's Madhav Mission`,
+    description: `27 years of trusted implant expertise by ${branch.doctors[0].name} in ${branch.name}. Implants from ₹15,000, No-Cost EMI, Invisalign Partner.`,
+    images: ["/images/logo.jpeg"],
   },
 };
 
@@ -36,29 +36,28 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Dentist",
-    name: "Balaji's Best Dental – Infinity Implant Studio",
-    image: "/images/logo-balaji.jpeg",
-    url: "https://balajisbestdental.vercel.app/",
+    name: "Dr. Ashutosh Deshpande's Madhav Mission",
+    image: "/images/logo.jpeg",
+    url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
     telephone: branch.contact.phones[0],
     email: branch.contact.email,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "GLR Enclave, Opp. NCL Godavari Apartments, Beside TNR School, Jeedimetla Pipeline Road",
-      addressLocality: "Hyderabad",
-      addressRegion: "TG",
-      postalCode: "500067",
+      streetAddress: "Deval Club, Ground Floor, Khasbag, Near Shahu Maidan Khau Galli",
+      addressLocality: "Kolhapur",
+      addressRegion: "MH",
+      postalCode: "416001",
       addressCountry: "IN",
     },
-    priceRange: "₹₹₹",
+    priceRange: "₹₹",
     openingHours: branch.contact.timings,
     sameAs: [branch.contact.googleMapsLink],
     medicalSpecialty: [
       "Dentistry",
       "DentalImplants",
       "Prosthodontics",
-      "Endodontics",
       "Orthodontics",
-      "PediatricDentistry",
+      "CosmeticDentistry",
     ],
   };
 

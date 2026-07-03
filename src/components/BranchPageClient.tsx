@@ -17,7 +17,8 @@ import Footer from "@/components/Footer";
 import StickyCTA from "@/components/StickyCTA";
 import PopupForm from "@/components/PopupForm";
 import BackgroundGraphics from "@/components/BackgroundGraphics";
-import WhatsAppButton from "@/components/WhatsAppButton";
+
+import ClinicPhotos from "@/components/ClinicPhotos";
 
 interface BranchPageClientProps {
   branch: BranchConfig;
@@ -135,6 +136,7 @@ export default function BranchPageClient({ branch }: BranchPageClientProps) {
         <WhyChooseUs branch={branch} />
         <DoctorProfile onBookAppointment={openPopup} branch={branch} />
         <OneRoofCare />
+        <ClinicPhotos onBookAppointment={openPopup} branch={branch} />
         <ServiceHighlights />
         <BeforeAfterSlider />
         <div className="h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent max-w-4xl mx-auto opacity-50" />
@@ -151,7 +153,7 @@ export default function BranchPageClient({ branch }: BranchPageClientProps) {
         onClose={closePopup}
         branch={branch}
       />
-      <WhatsAppButton branch={branch} />
+
     </div>
   );
 }

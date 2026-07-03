@@ -39,7 +39,7 @@ export default function HeroSection({ onBookAppointment, branch }: HeroSectionPr
         {/* Location pill with pink accent */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full badge-pink text-[10px] md:text-xs font-black uppercase tracking-[0.2em] mb-5">
           <span className="w-1.5 h-1.5 rounded-full bg-white/90" />
-          Balaji&apos;s Best Dental · {branch?.name || "Hyderabad"}
+          Madhav Mission · {branch?.name || "Kolhapur"}
         </div>
 
         {/* Hours + Directions info strip */}
@@ -71,12 +71,12 @@ export default function HeroSection({ onBookAppointment, branch }: HeroSectionPr
               <span className="text-xl sm:text-2xl">🦷</span>
             </div>
             <div className="text-left">
-              <p className="text-[9px] sm:text-[10px] text-[var(--accent-pink)] font-black uppercase tracking-[0.15em] sm:tracking-[0.2em] mb-0.5">Immediate Loading Implants</p>
+              <p className="text-[9px] sm:text-[10px] text-[var(--accent-pink)] font-black uppercase tracking-[0.15em] sm:tracking-[0.2em] mb-0.5">Implants Starting at ₹15,000</p>
               <h3 className="text-gray-900 font-black text-base sm:text-lg md:text-2xl leading-none">
-                Fixed Teeth in <span className="text-gradient-logo">3 Days</span>
+                Fixed Teeth with <span className="text-gradient-logo">27 Yrs Trust</span>
               </h3>
               <p className="text-gray-500 font-medium text-[10px] sm:text-[11px] md:text-sm mt-1">
-                Painless, sedation-assisted &amp; CBCT-guided
+                No-Cost EMI · Invisalign Partner · Kolhapur
               </p>
             </div>
           </div>
@@ -101,8 +101,8 @@ export default function HeroSection({ onBookAppointment, branch }: HeroSectionPr
             loop
             playsInline
             preload="auto"
+            src={branch?.heroVideo || "/implant.mp4"}
           >
-            <source src="/implant.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
           {/* Corner glow accent */}

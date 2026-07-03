@@ -32,7 +32,7 @@ export default function Header({ onBookAppointment, branch }: HeaderProps) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const locationName = branch ? branch.name : "Hyderabad";
+  const locationName = branch ? branch.name : "Kolhapur";
   const primaryPhone = branch ? branch.contact.phones[0] : "";
 
   return (
@@ -43,16 +43,16 @@ export default function Header({ onBookAppointment, branch }: HeaderProps) {
         <div className="flex items-center gap-4 md:gap-8">
           <div className="flex items-center">
             <Image
-              src="/images/logo-balaji.jpeg"
-              alt="Balaji's Best Dental – Infinity Implant Studio"
+              src="/madhav_mission_logo.jpeg"
+              alt="Dr. Ashutosh Deshpande's Madhav Mission"
               width={64}
               height={64}
               className="h-12 md:h-14 w-12 md:w-14 rounded-lg object-cover"
               priority
             />
             <div className="ml-2.5 hidden sm:flex flex-col leading-tight">
-              <span className="text-sm md:text-base font-bold tracking-tight text-gray-900">Balaji&apos;s Best Dental</span>
-              <span className="text-[9px] md:text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--brand-teal-deep)]">Infinity Implant Studio</span>
+              <span className="text-sm md:text-base font-bold tracking-tight text-gray-900">Madhav Mission</span>
+              <span className="text-[9px] md:text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--brand-teal-deep)]">Dr. Ashutosh Deshpande</span>
             </div>
           </div>
           <a 

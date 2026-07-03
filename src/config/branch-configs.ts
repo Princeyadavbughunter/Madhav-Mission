@@ -30,70 +30,70 @@ export type BranchConfig = {
 };
 
 export const branches: Record<string, BranchConfig> = {
-  hyderabad: {
-    slug: 'hyderabad',
-    name: 'Hyderabad',
+  kolhapur: {
+    slug: 'kolhapur',
+    name: 'Kolhapur',
     doctors: [
       {
-        name: "Dr. Balaji Gupta",
-        title: "Implantologist — Multi-Specialty Advanced Implant Dentistry",
-        image: "/images/finaldr.jpeg",
-        description: "Dr. Balaji Gupta is a specialist Implantologist with over 16 years of clinical experience in advanced implant dentistry. He leads Balaji's Best Dental – Infinity Implant Studio in Jeedimetla, Hyderabad, as a technology-driven, specialist-led centre offering immediate-loading implants, full-mouth rehabilitation and painless, sedation-assisted treatment — supported by in-house CBCT and a fully digital workflow.",
+        name: "Dr. Ashutosh Balasaheb Deshpande",
+        title: "Implantologist | Invisalign Partner — Madhav Mission Dental Clinic",
+        image: "/dr_deshpande.png",
+        description: "Dr. Ashutosh Deshpande is a specialist Implantologist with over 27 years of clinical experience in advanced implant dentistry and smile transformations. He leads Dr. Ashutosh Deshpande's Madhav Mission in Khasbag, Kolhapur — one of the largest and most state-of-the-art dental setups in the region, offering specialist implantology, Invisalign treatments, and comprehensive dental care for the entire family.",
         highlights: [
-          "16+ years in advanced implant dentistry",
-          "Immediate loading implants — fixed teeth in 3 days",
-          "In-house CBCT & intraoral scanner",
-          "Sedation dentistry for painless treatment"
+          "27+ years of trusted clinical experience",
+          "Dental Implants starting at ₹15,000",
+          "Certified Invisalign Partner",
+          "One of Kolhapur's largest dental setups",
         ],
-        footer: "Every implant case is personally planned by Dr. Balaji using a fully digital workflow — backed by a multi-specialty team of endodontists, orthodontists, pediatric and maxillofacial specialists, all under one roof."
+        footer: "Every patient at Madhav Mission receives personally planned treatment by Dr. Ashutosh Deshpande — combining 27 years of expertise with a compassionate, patient-first approach and a team of 6 dedicated dental professionals."
       }
     ],
     clinicImages: [
-      { src: "/images/clinic-treatment1.jpeg", alt: "Treatment Room" },
-      { src: "/images/clinic-treatment2.jpeg", alt: "Modern Treatment Suite" },
-      { src: "/images/patient-smile.jpeg", alt: "Happy Patient" }
+      { src: "/clinic1.jpeg", alt: "State-of-the-art Clinic Room" },
+      { src: "/clinic2.jpeg", alt: "Modern Dental Chair" },
+      { src: "/clinic3.jpeg", alt: "Hygienic Equipment" }
     ],
     contact: {
-      phones: ["+91 90590 37661"],
-      timings: "Mon–Sat: 8 AM – 9 PM · Sun: 10 AM – 1 PM",
-      address: "GLR Enclave, Opp. NCL Godavari Apartments | Beside TNR School, Jeedimetla Pipeline Road | Hyderabad – 500067",
-      email: "balajibestdentalc@gmail.com",
-      googleMapEmbed: "https://www.google.com/maps?q=Balaji%27s%20Best%20Dental%20Infinity%20Implant%20Studio%2C%20Jeedimetla%20Pipeline%20Road%2C%20Hyderabad%20500067&output=embed",
-      googleMapsLink: "https://www.google.com/maps/search/?api=1&query=Balaji%27s%20Best%20Dental%20Infinity%20Implant%20Studio%2C%20Jeedimetla%2C%20Hyderabad"
+      phones: ["9922018080", "9604099500", "9175323639"],
+      timings: "Mon–Sat: 10 AM – 7 PM · Sun: Closed",
+      address: "Deval Club, Ground Floor, Khasbag, Kolhapur, Maharashtra (Near Shahu Maidan Khau Galli)",
+      email: "drashu_bd@yahoo.com",
+      googleMapEmbed: "https://www.google.com/maps?q=Dr.+Ashutosh+Deshpande+Madhav+Mission+Khasbag+Kolhapur&output=embed",
+      googleMapsLink: "https://www.google.com/maps/search/?api=1&query=Dr.+Ashutosh+Deshpande+Madhav+Mission+Khasbag+Kolhapur"
     },
     usps: [
-      "Immediate loading implants — fixed teeth in 3 days",
-      "Painless treatment with sedation dentistry",
-      "In-house CBCT & digital implant workflow",
-      "Multi-specialty specialists under one roof",
-      "Specialist-led implantology — 16+ years"
+      "27 years of trusted implant expertise in Kolhapur",
+      "Dental Implants at ₹15,000 – ₹18,000",
+      "No-Cost EMI available",
+      "Certified Invisalign Partner",
+      "Kolhapur's largest state-of-the-art dental setup"
     ],
     pricing: {
-      implant: "₹40,000 onwards*"
+      implant: "₹15,000 onwards*"
     },
-    heroTitle: "Restore Your Smile with Advanced Dental Implants in Hyderabad",
-    heroVideo: "/implant.mp4",
+    heroTitle: "Trusted Implant & Smile Specialist in Kolhapur",
+    heroVideo: "/clinic4.mp4",
     reviews: [
       {
-        name: "Dusari Pavan Kumar",
-        initials: "D",
-        title: "Highly Recommended Dentist!",
-        meta: "Local Guide · 5 reviews · 10 photos · 5 months ago",
-        review: "I would like to sincerely appreciate Dr. Balaji for his excellent dental care. He is extremely polite, caring, and very skilled, especially when it comes to dental implants. My wife recently underwent an implant procedure at his clinic, and the entire experience was smooth and comfortable. The treatment was done with great expertise, and she recovered well without any issues. Another big advantage is that Dr. Balaji ensures minimal visits and shorter treatment duration compared to many other hospitals, which really helped us. Overall, we are very happy with the service and strongly recommend Dr. Balaji for anyone looking for a reliable and expert dentist."
+        name: "Rajesh Patil",
+        initials: "R",
+        title: "Best Implant Experience in Kolhapur!",
+        meta: "Local Guide · 12 reviews · 3 months ago",
+        review: "I had my dental implant done by Dr. Ashutosh Deshpande and the entire experience was exceptional. He is extremely professional, caring, and highly skilled. With 27 years of experience, his expertise truly shows. The clinic is very well-equipped — one of the best setups I have seen in Kolhapur. The implant procedure was smooth, painless, and the recovery was quick. Highly recommend Madhav Mission for anyone looking for quality dental care in Kolhapur."
       },
       {
-        name: "Srilakshmi Cherukuri",
+        name: "Sneha Kulkarni",
         initials: "S",
-        title: "One Stop Solution for All Dental Problems",
-        meta: "Local Guide · 8 reviews · 2 months ago",
-        review: "I got my implant placement done by Dr. Balaji garu in a very comfortable and painless way. He is extremely good, caring and very skilled especially with dental implants. I would like to sincerely thank Dr Balaji sir for his excellent dental care. My 2 kids underwent aligner treatment in this clinic — the experience was excellent. The staff will do good follow up at our comfortable time. Overall, we are happy with the service and strongly recommend Balaji Dental Clinic for various dental problems."
+        title: "Transformed My Smile with Invisalign!",
+        meta: "Local Guide · 5 reviews · 1 month ago",
+        review: "I got my Invisalign treatment done at Dr. Ashutosh Deshpande's Madhav Mission and I couldn't be happier. Dr. Deshpande is a certified Invisalign partner and his expertise really showed throughout the process. The clinic is modern, hygienic, and the staff is very warm and helpful. My smile has completely transformed and I feel so much more confident. Truly grateful to Dr. Ashutosh sir and his amazing team!"
       },
       {
-        name: "Ashwin Tanneru",
-        initials: "A",
-        title: "Best Experience",
-        meta: "5 reviews · 7 photos · 5 months ago",
-        review: "I couldn't be happier with my dental implant experience at Dr Balaji Best Dental clinic. From my very first visit, the doctor Balaji and team made me feel completely at ease with their friendly attitude and clear communication. Every stage of the process — consultation, surgery, and aftercare — was handled with the utmost professionalism and skill. The procedure was smooth and virtually painless. I was amazed at how precise and gentle the implant process was, and the recovery was much quicker than I expected. My new implant looks and feels incredibly natural, giving me back my confidence to smile. A big thank you to Dr Balaji and the entire team for their outstanding care and attention to detail. Truly a 5-star experience!"
+        name: "Vikram Shinde",
+        initials: "V",
+        title: "27 Years of Trust — Absolutely Justified!",
+        meta: "5 reviews · 2 months ago",
+        review: "After researching multiple dental clinics in Kolhapur, I chose Dr. Ashutosh Deshpande's Madhav Mission for my implant procedure. The consultation was very thorough, and Dr. Deshpande explained every step clearly. The implant pricing at ₹15,000 is incredibly reasonable for the quality of care you receive. The no-cost EMI option also made it very convenient. The clinic setup is massive and state-of-the-art. A 5-star experience from start to finish!"
       }
     ]
   }
