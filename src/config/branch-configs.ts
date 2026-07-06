@@ -37,7 +37,7 @@ export const branches: Record<string, BranchConfig> = {
       {
         name: "Dr. Ashutosh Balasaheb Deshpande",
         title: "Implantologist | Invisalign Partner — Madhav Mission Dental Clinic",
-        image: "/dr_deshpande.png",
+        image: "/drmhadev.jpeg",
         description: "Dr. Ashutosh Deshpande is a specialist Implantologist with over 27 years of clinical experience in advanced implant dentistry and smile transformations. He leads Dr. Ashutosh Deshpande's Madhav Mission in Khasbag, Kolhapur — one of the largest and most state-of-the-art dental setups in the region, offering specialist implantology, Invisalign treatments, and comprehensive dental care for the entire family.",
         highlights: [
           "27+ years of trusted clinical experience",

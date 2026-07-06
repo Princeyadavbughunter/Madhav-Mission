@@ -11,6 +11,7 @@ interface FAQItem {
 }
 
 const faqs: FAQItem[] = [
+  // ── Implant FAQs ──
   {
     question: "What are dental implants and are they permanent?",
     answer:
@@ -30,29 +31,31 @@ const faqs: FAQItem[] = [
     benefit: "Painless, sedation-assisted treatment from start to finish.",
   },
   {
-    question: "Why does in-house CBCT matter for implants?",
+    question: "How much do dental implants cost at Madhav Mission?",
     answer:
-      "A CBCT scan gives a precise 3D view of your bone and nerves, so every implant is planned digitally before surgery. Having it in-house means faster, safer, more accurate placement — no referrals or delays.",
-    benefit: "Precision planning for predictable, long-lasting results.",
+      "Our dental implants start at just ₹15,000 — one of the most affordable rates in Kolhapur without any compromise on quality. We also offer No-Cost EMI options so you can spread the investment conveniently. Every case is assessed individually and you'll receive a clear, transparent quote before any treatment begins.",
+    benefit: "World-class implants at Kolhapur's most affordable pricing.",
+  },
+
+  // ── Aligners / Invisalign FAQs ──
+  {
+    question: "What are Invisalign aligners and how do they work?",
+    answer:
+      "Invisalign aligners are custom-made, clear plastic trays that gradually shift your teeth into the correct position. As a certified Invisalign Partner, Dr. Ashutosh Deshpande uses 3D digital scanning to design your complete smile transformation — no metal wires, no brackets, just a series of nearly invisible trays you change every 1–2 weeks.",
+    benefit: "Straighten your teeth discreetly — no one will even notice.",
   },
   {
-    question: "Am I a candidate for dental implants?",
+    question: "How long does Invisalign treatment take?",
     answer:
-      "Most adults with one or more missing teeth are candidates. Even patients told they have insufficient bone can often be treated thanks to advanced grafting and full-arch techniques. A quick CBCT assessment confirms the right plan for you.",
-    benefit: "Personalised, specialist-led treatment planning.",
+      "Treatment duration depends on the complexity of your case. Mild corrections can be completed in as little as 6 months, while more comprehensive smile transformations typically take 12 to 18 months. Dr. Deshpande will give you a clear timeline after your initial digital scan and smile assessment.",
+    benefit: "A straighter, confident smile — often in under a year.",
   },
   {
-    question: "How long does the full implant process take?",
+    question: "Are Invisalign aligners comfortable and suitable for adults?",
     answer:
-      "Immediate-loading cases can deliver fixed teeth in a few days. Conventional implants typically take 3 to 6 months to allow the implant to fuse with the bone (osseointegration) before the final custom crown is fitted.",
-    benefit: "A rock-solid foundation for teeth that feel like your own.",
+      "Yes! Invisalign aligners are smooth, comfortable and removable — you can eat, drink and brush normally. They are ideal for working professionals and adults who want effective orthodontic treatment without the look of traditional braces. Since each tray is custom-fitted using digital impressions, the fit is precise and the experience is far more comfortable than metal braces.",
+    benefit: "Comfortable, removable, and virtually invisible — perfect for adults.",
   },
-  {
-    question: "What does an implant consultation include?",
-    answer:
-      "Your consultation covers a full oral examination, a CBCT-guided implant assessment and a transparent, personalised treatment plan — so you understand exactly what's involved before deciding.",
-    benefit: "Clear answers and a tailored plan, with no pressure.",
-  }
 ];
 
 export default function FAQSection() {
